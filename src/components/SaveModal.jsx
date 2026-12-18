@@ -1,6 +1,7 @@
-import React from 'react';
-import { Download, X } from 'lucide-react';
+import React, { useState } from 'react';
+import { Check, Download, X } from 'lucide-react';
 import { useIkEditor } from '../context/IkEditorContext';
+import { bakeCustomAnimationToSpine } from '../utils/fkBake';
 
 export const SaveModal = () => {
   const {
@@ -10,11 +11,42 @@ export const SaveModal = () => {
     setTitle,
     animationsStackRef,
     controlClips,
+    recordClips,
     keyFrames,
     duration,
+    pointerPosition,
+    editorRef,
+    selectedPose,
+    onSaveBakedAnimation,
   } = useIkEditor();
 
+  const [errorMsg, setErrorMsg] = useState(null);
+
   if (!isSaveModalOpen) return null;
+
+  const handleSaveToStudio = () => {
+    try {
+      setErrorMsg(null);
+      const spine = editorRef.current?.layers?.[0]?.character?.spine;
+      const baked = bakeCustomAnimationToSpine({
+        title,
+        spine,
+        animationsStack: animationsStackRef.current,
+        controlClips,
+        recordClips,
+        pointerPosition,
+      });
+      if (onSaveBakedAnimation) {
+        onSaveBakedAnimation({
+          ...baked,
+          structureId: selectedPose?.structure_id ?? null,
+        });
+      }
+      setIsSaveModalOpen(false);
+    } catch (err) {
+      setErrorMsg(err.message || 'Failed to bake animation');
+    }
+  };
 
   const handleExport = () => {
     const payload = {
@@ -107,10 +139,14 @@ export const SaveModal = () => {
           }}
         />
 
-        <div style={{ fontSize: 11, color: '#8f969f', marginBottom: 16 }}>
+        <div style={{ fontSize: 11, color: '#8f969f', marginBottom: 12 }}>
           Keyframes: <strong style={{ color: '#f4f5f6' }}>{keyFrames.length}</strong> ·
           Action clips: <strong style={{ color: '#f4f5f6' }}>{controlClips.length}</strong>
         </div>
+
+        {errorMsg && (
+          <div style={{ fontSize: 11, color: '#f87171', marginBottom: 12 }}>{errorMsg}</div>
+        )}
 
         <div style={{ display: 'flex', gap: 8, justifyContent: 'flex-end' }}>
           <button
@@ -134,13 +170,13 @@ export const SaveModal = () => {
             onClick={handleExport}
             style={{
               height: 34,
-              padding: '0 14px',
+              padding: '0 12px',
               borderRadius: 8,
-              border: '1px solid #4285f4',
-              backgroundColor: '#4285f4',
-              color: '#ffffff',
+              border: '1px solid #30343a',
+              backgroundColor: '#24272a',
+              color: '#f4f5f6',
               fontSize: 12,
-              fontWeight: 600,
+              fontWeight: 500,
               display: 'inline-flex',
               alignItems: 'center',
               gap: 6,
@@ -148,8 +184,31 @@ export const SaveModal = () => {
             }}
           >
             <Download size={14} />
-            Export JSON
+            <span>JSON</span>
           </button>
+          {onSaveBakedAnimation && (
+            <button
+              type="button"
+              onClick={handleSaveToStudio}
+              style={{
+                height: 34,
+                padding: '0 14px',
+                borderRadius: 8,
+                border: '1px solid #4285f4',
+                backgroundColor: '#4285f4',
+                color: '#ffffff',
+                fontSize: 12,
+                fontWeight: 600,
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: 6,
+                cursor: 'pointer',
+              }}
+            >
+              <Check size={14} />
+              <span>Save to Scene</span>
+            </button>
+          )}
         </div>
       </div>
     </div>

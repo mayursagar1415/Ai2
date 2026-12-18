@@ -682,7 +682,7 @@ function normalizeSpine38TimelineCurves(keyframes, props, defaultVal = 0) {
   }
 }
 
-function normalizeAnimationForSpine42(animMap) {
+export function normalizeAnimationForSpine42(animMap) {
   if (!animMap || typeof animMap !== 'object') return animMap;
   const copy = structuredClone(animMap);
   if (copy.bones) {

@@ -13,7 +13,13 @@ export const useIkEditor = () => {
   return ctx;
 };
 
-export const IkEditorProvider = ({ children }) => {
+export const IkEditorProvider = ({
+  children,
+  initialCharacterId = null,
+  initialStructureId = null,
+  onSaveBakedAnimation = null,
+  onClose = null,
+}) => {
   const editorRef = useRef(null);
   const selectorRef = useRef(null);
   const animationsStackRef = useRef({});
@@ -79,7 +85,23 @@ export const IkEditorProvider = ({ children }) => {
               Array.isArray(c.poses) &&
               c.poses.length > 0
           );
-          setCharacters([DEFAULT_CHARACTER, ...filtered]);
+          const allChars = [DEFAULT_CHARACTER, ...filtered];
+          setCharacters(allChars);
+          if (initialCharacterId != null || initialStructureId != null) {
+            const matchChar = allChars.find(
+              (c) =>
+                (initialCharacterId != null && c.id === initialCharacterId) ||
+                (initialStructureId != null &&
+                  c.poses?.some((p) => p.structure_id === initialStructureId))
+            );
+            if (matchChar) {
+              setSelectedCharacter(matchChar);
+              const matchPose =
+                matchChar.poses?.find((p) => p.structure_id === initialStructureId) ||
+                getDefaultPoseForCharacter(matchChar);
+              if (matchPose) setSelectedPose(matchPose);
+            }
+          }
         }
       })
       .catch((err) => console.error('Failed to load characters catalog:', err));
@@ -163,6 +185,8 @@ export const IkEditorProvider = ({ children }) => {
     selectedPose,
     selectCharacter,
     selectPose,
+    onSaveBakedAnimation,
+    onClose,
   };
 
   return (

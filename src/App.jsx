@@ -6,6 +6,13 @@ import { IkCanvasViewport } from './components/IkCanvasViewport';
 import { ActionsSidebar } from './components/ActionsSidebar';
 import { PlaybackControls } from './components/PlaybackControls';
 import { TimelinePanel } from './components/TimelinePanel';
+import { StudioProvider, useStudio } from './context/StudioContext';
+import { StudioHeader } from './components/studio/StudioHeader';
+import { StudioLeftRail } from './components/studio/StudioLeftRail';
+import { StudioObjectToolbar } from './components/studio/StudioObjectToolbar';
+import { StudioStageCanvas } from './components/studio/StudioStageCanvas';
+import { StudioRightInspector } from './components/studio/StudioRightInspector';
+import { StudioTimeline } from './components/studio/StudioTimeline';
 import { SaveModal } from './components/SaveModal';
 import {
   HEADER_HEIGHT,
@@ -55,6 +62,7 @@ const IkEditorShell = () => {
     setIsRecording,
     initialValues,
     setIsSaveModalOpen,
+    onClose,
   } = useIkEditor();
 
   const [activePanel, setActivePanel] = useState(null);
@@ -272,8 +280,8 @@ const IkEditorShell = () => {
             type="button"
             className="is-close"
             aria-label="Close custom animation editor"
-            onClick={handleClearAll}
-            title="Reset editor"
+            onClick={() => (onClose ? onClose() : handleClearAll())}
+            title={onClose ? 'Back to Studio' : 'Reset editor'}
           >
             <X size={12} />
           </button>
@@ -348,10 +356,44 @@ const IkEditorShell = () => {
   );
 };
 
+const StudioWorkspace = () => {
+  const { ikModalState, closeIkEditor, handleSaveBakedAnimation, toast } = useStudio();
+
+  return (
+    <div className="studio-root">
+      <StudioHeader />
+      <div className="studio-workspace">
+        <StudioLeftRail />
+        <main className="studio-center">
+          <StudioObjectToolbar />
+          <StudioStageCanvas />
+        </main>
+        <StudioRightInspector />
+      </div>
+      <StudioTimeline />
+
+      {toast && <div className="studio-toast">{toast.text}</div>}
+
+      {ikModalState.open && (
+        <div className="studio-ik-modal-overlay">
+          <IkEditorProvider
+            initialCharacterId={ikModalState.characterId}
+            initialStructureId={ikModalState.structureId}
+            onSaveBakedAnimation={handleSaveBakedAnimation}
+            onClose={closeIkEditor}
+          >
+            <IkEditorShell />
+          </IkEditorProvider>
+        </div>
+      )}
+    </div>
+  );
+};
+
 export default function App() {
   return (
-    <IkEditorProvider>
-      <IkEditorShell />
-    </IkEditorProvider>
+    <StudioProvider>
+      <StudioWorkspace />
+    </StudioProvider>
   );
 }

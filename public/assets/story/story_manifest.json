@@ -1,0 +1,230 @@
+[
+  {
+    "scene": 1,
+    "title": "Rainy Night Hut",
+    "duration": 20,
+    "scene_json": "https://ovh-assets.autodraft.kr/canvas-animations/scenes/json/2026-08-07/Village_Raining.json",
+    "captions": [
+      {
+        "start": 0.5,
+        "end": 5.08,
+        "text": "रामपुर गाँव में गरीब मोहन अपनी माँ के साथ टूटी झोपड़ी में रहता था।"
+      },
+      {
+        "start": 5.68,
+        "end": 11.8,
+        "text": "बेटा मोहन, बारिश से छत टपक रही है। कल सुबह जल्दी लकड़ी काटने जाना।"
+      }
+    ],
+    "voice_file": "/assets/story/clips/scene_01_voice.wav"
+  },
+  {
+    "scene": 2,
+    "title": "Morning Kitchen",
+    "duration": 20,
+    "scene_json": "https://ovh-assets.autodraft.kr/canvas-animations/scenes/json/2026-04-05/Rural_Kitchen_1.json",
+    "captions": [
+      {
+        "start": 0.5,
+        "end": 6.0,
+        "text": "बेटा, घर में आटा भी नहीं बचा है। आज भूखे पेट ही जाना पड़ेगा।"
+      },
+      {
+        "start": 6.6,
+        "end": 10.8,
+        "text": "चिंता मत करो माँ, आज मैं खूब लकड़ियाँ बेचकर पैसे लाऊँगा।"
+      }
+    ],
+    "voice_file": "/assets/story/clips/scene_02_voice.wav"
+  },
+  {
+    "scene": 3,
+    "title": "Village Path & Seth",
+    "duration": 20,
+    "scene_json": "https://ovh-assets.autodraft.kr/canvas-animations/scenes/json/2026-04-05/Village_Scene_Walk.json",
+    "captions": [
+      {
+        "start": 0.5,
+        "end": 7.08,
+        "text": "अरे मोहन! तेरी हालत देखकर लगता है आज भी खाली हाथ लौटेगा। हा हा!"
+      },
+      {
+        "start": 7.68,
+        "end": 12.33,
+        "text": "सेठ जी, कृपया मुझे काम दे दीजिए, मैं मेहनत से लकड़ी लाऊँगा।"
+      }
+    ],
+    "voice_file": "/assets/story/clips/scene_03_voice.wav"
+  },
+  {
+    "scene": 4,
+    "title": "Forest Woodcutting",
+    "duration": 20,
+    "scene_json": "https://ovh-assets.autodraft.kr/canvas-animations/scenes/json/2026-04-05/Forest_Scene.json",
+    "captions": [
+      {
+        "start": 0.5,
+        "end": 5.13,
+        "text": "मोहन ने दिन भर जंगल में लकड़ियाँ काटीं और शाम तक बुरी तरह थक गया।"
+      },
+      {
+        "start": 5.73,
+        "end": 9.84,
+        "text": "हे भगवान, बस माँ के लिए दो वक्त की रोटी का इंतज़ाम हो जाए।"
+      }
+    ],
+    "voice_file": "/assets/story/clips/scene_04_voice.wav"
+  },
+  {
+    "scene": 5,
+    "title": "Seth Haveli Loan",
+    "duration": 20,
+    "scene_json": "https://ovh-assets.autodraft.kr/canvas-animations/scenes/json/2026-04-05/Horror_Haveli_Outside_Night.json",
+    "captions": [
+      {
+        "start": 0.5,
+        "end": 6.33,
+        "text": "सेठ जी, माँ को तेज़ बुखार है! मुझे थोड़े पैसे उधार दे दीजिए।"
+      },
+      {
+        "start": 6.93,
+        "end": 11.54,
+        "text": "पैसे तो दूँगा, पर ब्याज नहीं लौटाया तो तेरी झोपड़ी ज़ब्त कर लूँगा!"
+      }
+    ],
+    "voice_file": "/assets/story/clips/scene_05_voice.wav"
+  },
+  {
+    "scene": 6,
+    "title": "Samosa Idea",
+    "duration": 20,
+    "scene_json": "https://ovh-assets.autodraft.kr/canvas-animations/scenes/json/2026-04-05/Village_House_Interior_1.json",
+    "captions": [
+      {
+        "start": 0.5,
+        "end": 6.74,
+        "text": "बेटा, गीली लकड़ियों से गुज़ारा नहीं होगा। क्यों न हम गरमा-गरम समोसे बेचें?"
+      },
+      {
+        "start": 7.34,
+        "end": 13.72,
+        "text": "हाँ माँ! यह बढ़िया विचार है। हम मेहनत से स्वादिष्ट समोसे बनाएँगे।"
+      }
+    ],
+    "voice_file": "/assets/story/clips/scene_06_voice.wav"
+  },
+  {
+    "scene": 7,
+    "title": "Market Sabotage",
+    "duration": 20,
+    "scene_json": "https://ovh-assets.autodraft.kr/canvas-animations/scenes/json/2026-04-05/Village_Market_Day.json",
+    "captions": [
+      {
+        "start": 0.5,
+        "end": 4.89,
+        "text": "हेमू हलवाई ने जलन में अपने गुंडों से मोहन के समोसे फेंकवा दिए!"
+      },
+      {
+        "start": 5.49,
+        "end": 10.22,
+        "text": "पहले ही दिन सारा सामान बर्बाद हो गया और मोहन रोता हुआ घर लौटा।"
+      }
+    ],
+    "voice_file": "/assets/story/clips/scene_07_voice.wav"
+  },
+  {
+    "scene": 8,
+    "title": "Eviction Night",
+    "duration": 20,
+    "scene_json": "https://ovh-assets.autodraft.kr/canvas-animations/scenes/json/2026-08-07/Village_House_Night.json",
+    "captions": [
+      {
+        "start": 0.5,
+        "end": 5.66,
+        "text": "समय पूरा हुआ मोहन! अब यह झोपड़ी मेरी है, निकल जाओ यहाँ से!"
+      },
+      {
+        "start": 6.26,
+        "end": 10.99,
+        "text": "भगवान सब देख रहा है बेटा, सच्चाई की राह कभी मत छोड़ना।"
+      }
+    ],
+    "voice_file": "/assets/story/clips/scene_08_voice.wav"
+  },
+  {
+    "scene": 9,
+    "title": "Old Baba Blessing",
+    "duration": 20,
+    "scene_json": "https://ovh-assets.autodraft.kr/canvas-animations/scenes/json/2026-04-05/Animal_River_1.json",
+    "captions": [
+      {
+        "start": 0.5,
+        "end": 5.23,
+        "text": "नदी किनारे मोहन ने भूखे बूढ़े बाबा को अपने समोसे प्यार से खिलाए।"
+      },
+      {
+        "start": 5.83,
+        "end": 11.66,
+        "text": "तेरी दया से मैं प्रसन्न हूँ बेटा! यह जादुई जड़ी-बूटी ले, भाग्य बदल जाएगा।"
+      }
+    ],
+    "voice_file": "/assets/story/clips/scene_09_voice.wav"
+  },
+  {
+    "scene": 10,
+    "title": "Repaying Seth",
+    "duration": 20,
+    "scene_json": "https://ovh-assets.autodraft.kr/canvas-animations/scenes/json/2026-04-05/Haveli_1.json",
+    "captions": [
+      {
+        "start": 0.5,
+        "end": 5.08,
+        "text": "मोहन के समोसों की खुशबू पूरे गाँव में फैल गई और वह अमीर हो गया।"
+      },
+      {
+        "start": 5.68,
+        "end": 11.9,
+        "text": "सेठ जी, यह लीजिए पूरा कर्ज़ और ब्याज। अब हमारी झोपड़ी के कागज़ लौटा दीजिए।"
+      }
+    ],
+    "voice_file": "/assets/story/clips/scene_10_voice.wav"
+  },
+  {
+    "scene": 11,
+    "title": "Hemu Theft & Fire",
+    "duration": 20,
+    "scene_json": "https://ovh-assets.autodraft.kr/canvas-animations/scenes/json/2026-04-05/Samosa_Shop.json",
+    "captions": [
+      {
+        "start": 0.5,
+        "end": 5.11,
+        "text": "लालची हेमू ने जड़ी-बूटी चुरा ली, पर उसके समोसे कड़वे ज़हर बन गए!"
+      },
+      {
+        "start": 5.71,
+        "end": 10.22,
+        "text": "गुस्से में फेंका डिब्बा खौलते तेल में गिरा और हेमू की दुकान जल गई।"
+      }
+    ],
+    "voice_file": "/assets/story/clips/scene_11_voice.wav"
+  },
+  {
+    "scene": 12,
+    "title": "Forgiveness & Moral",
+    "duration": 20,
+    "scene_json": "https://ovh-assets.autodraft.kr/canvas-animations/scenes/json/2026-04-05/Samosa_Shop.json",
+    "captions": [
+      {
+        "start": 0.5,
+        "end": 4.8,
+        "text": "मुझे माफ़ कर दो मोहन भाई, लालच ने मुझे अंधा कर दिया था।"
+      },
+      {
+        "start": 5.4,
+        "end": 11.44,
+        "text": "सच्चा जादू ईमानदारी और मेहनत में है। यही इस कहानी की सीख है।"
+      }
+    ],
+    "voice_file": "/assets/story/clips/scene_12_voice.wav"
+  }
+]
