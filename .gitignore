@@ -5,9 +5,8 @@ node_modules/
 dist/
 .vite/
 
-# Local reference / cache assets
+# Local reference / cache
 /_ref_assets/
-/assets/
 
 # Logs & OS files
 *.log
