@@ -291,7 +291,7 @@ export const StudioTimeline = () => {
       {/* Multi-Track Body */}
       <div className="studio-tl-body">
         <div className="studio-tl-labels">
-          <div className="studio-tl-version">v85.11.10</div>
+          <div className="studio-tl-version">v1.0.0</div>
           {layers.map((l) => (
             <div
               key={l.id}

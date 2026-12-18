@@ -44,7 +44,7 @@ export const StudioHeader = () => {
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = `${(projectTitle || 'autodraft-project').replace(/\s+/g, '_')}.json`;
+    a.download = `${(projectTitle || 'animation-project').replace(/\s+/g, '_')}.json`;
     a.click();
     URL.revokeObjectURL(url);
     showToast('Project saved as JSON');
@@ -112,7 +112,7 @@ export const StudioHeader = () => {
   return (
     <header className="studio-header">
       <div className="studio-header-left">
-        <button type="button" className="studio-icon-btn" title="Autodraft Studio">
+        <button type="button" className="studio-icon-btn" title="Animation Studio">
           <ArrowLeft size={16} />
         </button>
 
@@ -126,8 +126,6 @@ export const StudioHeader = () => {
           />
           <Pencil size={12} className="studio-title-pencil" />
         </div>
-
-        <span className="studio-id-badge">ID: 22529029</span>
 
         <button
           type="button"

@@ -23,7 +23,7 @@ const createEmptyScene = (name = 'Scene 1') => ({
 export const StudioProvider = ({ children }) => {
   const stageCanvasRef = useRef(null);
 
-  const [projectTitle, setProjectTitle] = useState('New Project 9');
+  const [projectTitle, setProjectTitle] = useState('Untitled Project');
   const [scenes, setScenes] = useState(() => [createEmptyScene('Scene 1')]);
   const [currentSceneId, setCurrentSceneId] = useState(() => scenes[0]?.id);
 

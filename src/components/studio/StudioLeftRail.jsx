@@ -288,7 +288,7 @@ export const StudioLeftRail = () => {
                   onClick={() =>
                     addTextToScene({
                       name: 'Dialogue',
-                      text: '"Hello! Welcome to Autodraft Studio."',
+                      text: '"Hello! Welcome to Animation Studio."',
                       fontSize: 24,
                       color: '#ffffff',
                       bgColor: 'rgba(0,0,0,0.65)',
