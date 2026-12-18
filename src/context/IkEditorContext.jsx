@@ -1,5 +1,9 @@
-import React, { createContext, useContext, useEffect, useRef, useState } from 'react';
-import { DEFAULT_PIXELS_PER_SECOND } from '../utils/spineIkHelpers';
+import React, { createContext, useContext, useEffect, useMemo, useRef, useState } from 'react';
+import {
+  DEFAULT_CHARACTER,
+  DEFAULT_PIXELS_PER_SECOND,
+  getDefaultPoseForCharacter,
+} from '../utils/spineIkHelpers';
 
 const IkEditorContext = createContext(null);
 
@@ -29,20 +33,95 @@ export const IkEditorProvider = ({ children }) => {
   const [isRecording, setIsRecording] = useState(false);
   const [isSaveModalOpen, setIsSaveModalOpen] = useState(false);
   const [title, setTitle] = useState('Custom Animation');
-  const [presets, setPresets] = useState({ EXPRESSION: [], HAND: [], LEGS: [] });
+  const [fallbackPresets, setFallbackPresets] = useState({
+    PRIMARY: [],
+    EXPRESSION: [],
+    HAND: [],
+    LEGS: [],
+  });
+  const [structures, setStructures] = useState({});
+  const [characters, setCharacters] = useState([DEFAULT_CHARACTER]);
+  const [selectedCharacter, setSelectedCharacter] = useState(DEFAULT_CHARACTER);
+  const [selectedPose, setSelectedPose] = useState(() =>
+    getDefaultPoseForCharacter(DEFAULT_CHARACTER)
+  );
 
   useEffect(() => {
     fetch('/assets/rig/presets_530242.json')
       .then((r) => r.json())
       .then((data) => {
-        setPresets({
+        setFallbackPresets({
+          PRIMARY: data.PRIMARY ?? [],
           EXPRESSION: data.EXPRESSION ?? [],
           HAND: data.HAND ?? [],
           LEGS: data.LEGS ?? [],
         });
       })
-      .catch((err) => console.error('Failed to load presets:', err));
+      .catch((err) => console.error('Failed to load fallback presets:', err));
+
+    fetch('/assets/rig/autodraft_structures.json')
+      .then((r) => r.json())
+      .then((data) => {
+        if (data && typeof data === 'object') {
+          setStructures(data);
+        }
+      })
+      .catch((err) => console.error('Failed to load structures:', err));
+
+    fetch('/assets/rig/autodraft_rig_characters.json')
+      .then((r) => r.json())
+      .then((data) => {
+        const list = data?.characters;
+        if (Array.isArray(list) && list.length) {
+          const filtered = list.filter(
+            (c) =>
+              c.id !== DEFAULT_CHARACTER.id &&
+              Array.isArray(c.poses) &&
+              c.poses.length > 0
+          );
+          setCharacters([DEFAULT_CHARACTER, ...filtered]);
+        }
+      })
+      .catch((err) => console.error('Failed to load characters catalog:', err));
   }, []);
+
+  const presets = useMemo(() => {
+    const structId = selectedPose?.structure_id ?? 530242;
+    const structAnims = structures[String(structId)]?.animations;
+    if (structAnims) {
+      return {
+        PRIMARY: structAnims.PRIMARY ?? [],
+        EXPRESSION: structAnims.EXPRESSION ?? [],
+        HAND: structAnims.HAND ?? [],
+        LEGS: structAnims.LEGS ?? [],
+      };
+    }
+    return fallbackPresets;
+  }, [fallbackPresets, selectedPose, structures]);
+
+  const resetTimelineState = () => {
+    setIsPlaying(false);
+    setPointerPosition(0);
+    setKeyFrames([]);
+    setSelectedKeyFrame(null);
+    setControlClips([]);
+    setSelectedControlClipId(null);
+    setRecordClips([]);
+    setSelectedRecordClipId(null);
+    setIsRecording(false);
+    animationsStackRef.current = {};
+  };
+
+  const selectCharacter = (charEntry) => {
+    resetTimelineState();
+    setSelectedCharacter(charEntry);
+    setSelectedPose(getDefaultPoseForCharacter(charEntry));
+  };
+
+  const selectPose = (poseEntry) => {
+    resetTimelineState();
+    setSelectedPose(poseEntry);
+  };
 
   const value = {
     editorRef,
@@ -79,6 +158,11 @@ export const IkEditorProvider = ({ children }) => {
     title,
     setTitle,
     presets,
+    characters,
+    selectedCharacter,
+    selectedPose,
+    selectCharacter,
+    selectPose,
   };
 
   return (

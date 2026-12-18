@@ -1,6 +1,7 @@
-import React, { useState } from 'react';
-import { Search } from 'lucide-react';
+import React, { useEffect, useState } from 'react';
+import { Search, Users } from 'lucide-react';
 import { useIkEditor } from '../context/IkEditorContext';
+import { toProxyUrl } from '../utils/spineIkHelpers';
 
 const RunningFigureIcon = ({ size = 18 }) => (
   <svg
@@ -29,15 +30,33 @@ export const ActionsSidebar = ({
 }) => {
   const [activeTab, setActiveTab] = useState('expression');
   const [search, setSearch] = useState('');
-  const { presets } = useIkEditor();
+  const [charSearch, setCharSearch] = useState('');
+  const {
+    presets,
+    characters,
+    selectedCharacter,
+    selectedPose,
+    selectCharacter,
+    selectPose,
+  } = useIkEditor();
+
+  useEffect(() => {
+    const hasExpr = (presets.EXPRESSION?.length ?? 0) > 0;
+    const hasPrimary = (presets.PRIMARY?.length ?? 0) > 0;
+    if (!hasExpr && hasPrimary) {
+      setActiveTab('primary');
+    }
+  }, [presets.EXPRESSION?.length, presets.PRIMARY?.length, selectedCharacter?.id]);
 
   const sections = [
+    { kind: 'primary', title: 'Action', options: presets.PRIMARY || [] },
     { kind: 'expression', title: 'Facial', options: presets.EXPRESSION || [] },
     { kind: 'hands', title: 'Hands', options: presets.HAND || [] },
     { kind: 'legs', title: 'Legs', options: presets.LEGS || [] },
   ];
 
   const tabs = [
+    { kind: 'primary', label: 'Action' },
     { kind: 'expression', label: 'Facial' },
     { kind: 'hands', label: 'Hands' },
     { kind: 'legs', label: 'Legs' },
@@ -58,6 +77,11 @@ export const ActionsSidebar = ({
         .filter((sec) => sec.options.length > 0)
     : sections.filter((sec) => sec.kind === activeTab);
 
+  const charQuery = charSearch.trim().toLowerCase();
+  const visibleCharacters = charQuery
+    ? characters.filter((c) => (c.name || '').toLowerCase().includes(charQuery))
+    : characters;
+
   return (
     <>
       <nav className="ik-animation-desktop-tools" aria-label="IK editor tools">
@@ -69,6 +93,16 @@ export const ActionsSidebar = ({
         >
           <RunningFigureIcon size={18} />
           <span>Actions</span>
+        </button>
+
+        <button
+          type="button"
+          className={activePanel === 'characters' ? 'is-active' : ''}
+          aria-pressed={activePanel === 'characters'}
+          onClick={() => onPanelChange('characters')}
+        >
+          <Users size={18} />
+          <span>Characters</span>
         </button>
       </nav>
 
@@ -147,6 +181,85 @@ export const ActionsSidebar = ({
 
               {!visibleSections.some((s) => s.options.length > 0) && (
                 <div className="ik-animation-actions__empty">No actions found</div>
+              )}
+            </div>
+          </div>
+        </aside>
+      )}
+
+      {activePanel === 'characters' && (
+        <aside className="ik-animation-desktop-sidebar" aria-label="Characters sidebar">
+          <header>
+            <strong>Characters ({visibleCharacters.length})</strong>
+            <button
+              type="button"
+              aria-label="Close Characters sidebar"
+              onClick={() => onPanelChange('characters')}
+            >
+              ×
+            </button>
+          </header>
+          <div className="ik-animation-desktop-sidebar__content">
+            <div className="ik-animation-actions">
+              <div className="ik-animation-actions__toolbar">
+                <label className="ik-animation-actions__search">
+                  <Search size={13} />
+                  <input
+                    type="search"
+                    value={charSearch}
+                    onChange={(e) => setCharSearch(e.target.value)}
+                    placeholder="Search all characters"
+                    aria-label="Search all characters"
+                  />
+                </label>
+
+                {selectedCharacter?.poses?.length > 1 && (
+                  <div
+                    className="ik-animation-actions__tabs"
+                    style={{
+                      display: 'flex',
+                      flexWrap: 'wrap',
+                      gap: 4,
+                      marginTop: 4,
+                    }}
+                  >
+                    {selectedCharacter.poses.map((p) => (
+                      <button
+                        key={`${p.structure_id}_${p.pose}`}
+                        type="button"
+                        className={selectedPose?.pose === p.pose ? 'is-active' : ''}
+                        style={{ flex: '1 1 auto', padding: '0 8px' }}
+                        onClick={() => selectPose(p)}
+                      >
+                        <span>{p.pose}</span>
+                      </button>
+                    ))}
+                  </div>
+                )}
+              </div>
+
+              <div className="ik-animation-actions__grid">
+                {visibleCharacters.map((charItem) => {
+                  const isSelected = selectedCharacter?.id === charItem.id;
+                  const thumbSrc = toProxyUrl(
+                    charItem.thumbnail_url || charItem.poses?.[0]?.atlas_png
+                  );
+                  return (
+                    <button
+                      key={charItem.id}
+                      type="button"
+                      className={isSelected ? 'is-selected' : ''}
+                      onClick={() => selectCharacter(charItem)}
+                    >
+                      <img src={thumbSrc} alt="" loading="lazy" />
+                      <span>{charItem.name}</span>
+                    </button>
+                  );
+                })}
+              </div>
+
+              {visibleCharacters.length === 0 && (
+                <div className="ik-animation-actions__empty">No characters found</div>
               )}
             </div>
           </div>

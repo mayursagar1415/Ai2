@@ -71,7 +71,7 @@ const IkEditorShell = () => {
         }
         return acc;
       },
-      { expression: null, hands: null, legs: null }
+      { primary: null, expression: null, hands: null, legs: null }
     );
   }, [controlClips, pointerPosition]);
 
@@ -192,11 +192,11 @@ const IkEditorShell = () => {
       return;
     }
 
-    let anim = spine.skeleton.data.animations.find((a) => a.name === animationName);
+    let anim = spine.skeleton.data.animations.find((a) => a?.name === animationName);
     if (!anim) {
       try {
         await char.assetManager.addAnimationToSpine(animationName);
-        anim = spine.skeleton.data.animations.find((a) => a.name === animationName);
+        anim = spine.skeleton.data.animations.find((a) => a?.name === animationName);
       } catch (err) {
         console.error('Failed to load action animation:', err);
         showToast(`Couldn't load ${animationName.replace(/_/g, ' ')}`);
@@ -240,7 +240,7 @@ const IkEditorShell = () => {
     spine.skeleton.updateWorldTransform(Physics.none);
   };
 
-  const sidebarOpen = activePanel === 'actions';
+  const sidebarOpen = Boolean(activePanel);
 
   return (
     <div className="ik-editor-root" role="dialog" aria-label="Custom Animation IK editor">

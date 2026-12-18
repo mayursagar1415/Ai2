@@ -5,14 +5,14 @@ import { TransformComponent, TransformWrapper, useControls } from 'react-zoom-pa
 import { Hand, Minus, Plus, RotateCcw } from 'lucide-react';
 import { useIkEditor } from '../context/IkEditorContext';
 import {
-  IGNORED_IK_CONSTRAINTS,
   captureIkPose,
   findIkConstraint,
   getEyeBones,
   getHandIkConstraints,
+  getIgnoredIkSet,
   getIkConstraints,
   getNeckBone,
-  loadDoctorKapoorRig,
+  loadCharacterRig,
   loadPresetAnimation,
   refreshSpineMesh,
   setHandIkMix,
@@ -81,10 +81,32 @@ const ViewportBridge = ({ containerRef, isPanning, isSpacePressed }) => {
     setLoadState,
     setInitialValues,
     presets,
+    selectedCharacter,
+    selectedPose,
   } = useIkEditor();
 
   const presetsRef = useRef(presets);
   presetsRef.current = presets;
+
+  useEffect(() => {
+    const onZoomChange = (e) => {
+      const app = editorRef.current?.app;
+      const host = containerRef.current;
+      if (!app || !host) return;
+      const zoomScale = Math.max(1, e.detail?.scale ?? 1);
+      const targetRes = Math.min(6, (window.devicePixelRatio || 1) * zoomScale);
+      if (Math.abs(app.renderer.resolution - targetRes) > 0.15) {
+        app.renderer.resolution = targetRes;
+        app.renderer.resize(
+          Math.max(1, host.clientWidth),
+          Math.max(1, host.clientHeight)
+        );
+      }
+    };
+    window.addEventListener('ik-zoom-resolution-update', onZoomChange);
+    return () =>
+      window.removeEventListener('ik-zoom-resolution-update', onZoomChange);
+  }, [containerRef, editorRef]);
 
   useEffect(() => {
     const onReset = () => {
@@ -133,7 +155,10 @@ const ViewportBridge = ({ containerRef, isPanning, isSpacePressed }) => {
         app.canvas.style.display = 'block';
         host.appendChild(app.canvas);
 
-        const { spine, skeletonJson, initialValues } = await loadDoctorKapoorRig();
+        const { spine, skeletonJson, initialValues } = await loadCharacterRig(
+          selectedCharacter,
+          selectedPose
+        );
         if (destroyed) return;
 
         setInitialValues(initialValues);
@@ -239,8 +264,12 @@ const ViewportBridge = ({ containerRef, isPanning, isSpacePressed }) => {
         const toSkeletonCoords = (pixiX, pixiY) =>
           spine.toLocal(new Point(pixiX, pixiY));
 
+        const ignoredIkSet = getIgnoredIkSet(
+          selectedPose?.enableIKBones || selectedCharacter?.enableIKBones
+        );
+
         getIkConstraints(spine.skeleton).forEach((constraint) => {
-          if (!constraint.target || IGNORED_IK_CONSTRAINTS.has(constraint.target.data.name)) {
+          if (!constraint.target || ignoredIkSet.has(constraint.target.data.name)) {
             return;
           }
           const g = new Graphics();
@@ -727,6 +756,7 @@ const ViewportBridge = ({ containerRef, isPanning, isSpacePressed }) => {
           assetManager: {
             addAnimationToSpine: async (animName) => {
               const all = [
+                ...(presetsRef.current.PRIMARY || []),
                 ...(presetsRef.current.EXPRESSION || []),
                 ...(presetsRef.current.HAND || []),
                 ...(presetsRef.current.LEGS || []),
@@ -777,7 +807,7 @@ const ViewportBridge = ({ containerRef, isPanning, isSpacePressed }) => {
       editorRef.current = null;
       selectorRef.current = null;
     };
-  }, [containerRef, editorRef, selectorRef, setInitialValues, setLoadState]);
+  }, [containerRef, editorRef, selectedCharacter, selectedPose, selectorRef, setInitialValues, setLoadState]);
 
   // Hide overlay handles during playback
   useEffect(() => {
@@ -921,6 +951,13 @@ export const IkCanvasViewport = ({ isPanning, onPanToggle, isSpacePressed }) => 
           excluded: ['ik-animation-ik-pointer'],
         }}
         wheel={{ step: 0.5, smoothStep: 0.012 }}
+        onTransformed={(_, state) => {
+          window.dispatchEvent(
+            new CustomEvent('ik-zoom-resolution-update', {
+              detail: { scale: state.scale },
+            })
+          );
+        }}
       >
         <ViewportBridge
           containerRef={containerRef}
