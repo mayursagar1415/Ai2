@@ -1,0 +1,167 @@
+
+Police_Car.png
+size: 2876,1312
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: true
+  xy: 2268, 1189
+  size: 119, 183
+  orig: 119, 183
+  offset: 0, 0
+  index: -1
+2
+  rotate: true
+  xy: 2268, 1068
+  size: 119, 183
+  orig: 119, 183
+  offset: 0, 0
+  index: -1
+Back
+  rotate: true
+  xy: 2, 48
+  size: 1260, 525
+  orig: 1260, 525
+  offset: 0, 0
+  index: -1
+Body
+  rotate: true
+  xy: 529, 48
+  size: 1260, 525
+  orig: 1260, 525
+  offset: 0, 0
+  index: -1
+Effect
+  rotate: false
+  xy: 2, 18
+  size: 104, 28
+  orig: 104, 28
+  offset: 0, 0
+  index: -1
+S1_1
+  rotate: false
+  xy: 1056, 295
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_2
+  rotate: false
+  xy: 1359, 295
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_3
+  rotate: false
+  xy: 1662, 295
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_4
+  rotate: false
+  xy: 1965, 295
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_5
+  rotate: true
+  xy: 2466, 1007
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_6
+  rotate: false
+  xy: 2268, 343
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_7
+  rotate: false
+  xy: 2466, 33
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_8
+  rotate: false
+  xy: 2476, 697
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_9
+  rotate: false
+  xy: 2571, 387
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S2_1
+  rotate: true
+  xy: 1056, 605
+  size: 703, 291
+  orig: 703, 291
+  offset: 0, 0
+  index: -1
+S2_2
+  rotate: true
+  xy: 1349, 605
+  size: 703, 291
+  orig: 703, 291
+  offset: 0, 0
+  index: -1
+S2_3
+  rotate: false
+  xy: 1056, 2
+  size: 703, 291
+  orig: 703, 291
+  offset: 0, 0
+  index: -1
+S2_4
+  rotate: true
+  xy: 1642, 605
+  size: 703, 291
+  orig: 703, 291
+  offset: 0, 0
+  index: -1
+S2_5
+  rotate: true
+  xy: 1935, 605
+  size: 703, 291
+  orig: 703, 291
+  offset: 0, 0
+  index: -1
+S2_6
+  rotate: false
+  xy: 1761, 2
+  size: 703, 291
+  orig: 703, 291
+  offset: 0, 0
+  index: -1
+Shine
+  rotate: true
+  xy: 108, 19
+  size: 27, 439
+  orig: 27, 439
+  offset: 0, 0
+  index: -1
+Smoke (2)
+  rotate: false
+  xy: 2268, 901
+  size: 168, 165
+  orig: 168, 165
+  offset: 0, 0
+  index: -1
+Tyre1
+  rotate: false
+  xy: 2228, 653
+  size: 246, 246
+  orig: 246, 246
+  offset: 0, 0
+  index: -1

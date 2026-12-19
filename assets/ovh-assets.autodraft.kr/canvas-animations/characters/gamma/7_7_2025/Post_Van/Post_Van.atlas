@@ -1,0 +1,167 @@
+
+Postman_Car.png
+size: 2688,1684
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: false
+  xy: 2466, 1205
+  size: 167, 226
+  orig: 167, 226
+  offset: 0, 0
+  index: -1
+2
+  rotate: false
+  xy: 2466, 977
+  size: 167, 226
+  orig: 167, 226
+  offset: 0, 0
+  index: -1
+Back
+  rotate: false
+  xy: 2, 988
+  size: 1435, 691
+  orig: 1435, 691
+  offset: 0, 0
+  index: -1
+Body
+  rotate: false
+  xy: 2, 295
+  size: 1435, 691
+  orig: 1435, 691
+  offset: 0, 0
+  index: -1
+Effect
+  rotate: true
+  xy: 2045, 696
+  size: 104, 28
+  orig: 104, 28
+  offset: 0, 0
+  index: -1
+S1_1
+  rotate: false
+  xy: 1439, 492
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_2
+  rotate: false
+  xy: 1742, 492
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_3
+  rotate: true
+  xy: 1439, 189
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_4
+  rotate: false
+  xy: 1749, 182
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_5
+  rotate: false
+  xy: 2144, 666
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_6
+  rotate: false
+  xy: 2052, 356
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_7
+  rotate: false
+  xy: 2052, 46
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_8
+  rotate: false
+  xy: 2355, 356
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_9
+  rotate: false
+  xy: 2355, 46
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S2_1
+  rotate: false
+  xy: 1439, 1388
+  size: 703, 291
+  orig: 703, 291
+  offset: 0, 0
+  index: -1
+S2_2
+  rotate: false
+  xy: 2, 2
+  size: 703, 291
+  orig: 703, 291
+  offset: 0, 0
+  index: -1
+S2_3
+  rotate: false
+  xy: 1439, 1095
+  size: 703, 291
+  orig: 703, 291
+  offset: 0, 0
+  index: -1
+S2_4
+  rotate: false
+  xy: 707, 2
+  size: 703, 291
+  orig: 703, 291
+  offset: 0, 0
+  index: -1
+S2_5
+  rotate: false
+  xy: 1439, 802
+  size: 703, 291
+  orig: 703, 291
+  offset: 0, 0
+  index: -1
+S2_6
+  rotate: true
+  xy: 2144, 976
+  size: 703, 291
+  orig: 703, 291
+  offset: 0, 0
+  index: -1
+Shine
+  rotate: false
+  xy: 2437, 992
+  size: 27, 439
+  orig: 27, 439
+  offset: 0, 0
+  index: -1
+Smoke (2)
+  rotate: false
+  xy: 2447, 810
+  size: 168, 165
+  orig: 168, 165
+  offset: 0, 0
+  index: -1
+Tyre1
+  rotate: false
+  xy: 2437, 1433
+  size: 246, 246
+  orig: 246, 246
+  offset: 0, 0
+  index: -1
