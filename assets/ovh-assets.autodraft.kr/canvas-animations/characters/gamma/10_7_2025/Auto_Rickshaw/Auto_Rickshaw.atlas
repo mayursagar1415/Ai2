@@ -1,0 +1,167 @@
+
+Rickshaw_New.png
+size: 2940,1384
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: false
+  xy: 1660, 45
+  size: 161, 231
+  orig: 161, 231
+  offset: 0, 0
+  index: -1
+2
+  rotate: false
+  xy: 1823, 45
+  size: 161, 231
+  orig: 161, 231
+  offset: 0, 0
+  index: -1
+Back
+  rotate: false
+  xy: 967, 588
+  size: 963, 791
+  orig: 963, 791
+  offset: 0, 0
+  index: -1
+Body
+  rotate: false
+  xy: 2, 588
+  size: 963, 791
+  orig: 963, 791
+  offset: 0, 0
+  index: -1
+Effect
+  rotate: true
+  xy: 1932, 660
+  size: 104, 28
+  orig: 104, 28
+  offset: 0, 0
+  index: -1
+S1_1
+  rotate: false
+  xy: 2637, 1071
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_2
+  rotate: false
+  xy: 1412, 278
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_3
+  rotate: false
+  xy: 2637, 761
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_4
+  rotate: false
+  xy: 1715, 278
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_5
+  rotate: false
+  xy: 2018, 456
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_6
+  rotate: false
+  xy: 2018, 146
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_7
+  rotate: false
+  xy: 2321, 456
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_8
+  rotate: false
+  xy: 2321, 146
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_9
+  rotate: false
+  xy: 2624, 451
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S2_1
+  rotate: false
+  xy: 2, 295
+  size: 703, 291
+  orig: 703, 291
+  offset: 0, 0
+  index: -1
+S2_2
+  rotate: false
+  xy: 1932, 1088
+  size: 703, 291
+  orig: 703, 291
+  offset: 0, 0
+  index: -1
+S2_3
+  rotate: false
+  xy: 2, 2
+  size: 703, 291
+  orig: 703, 291
+  offset: 0, 0
+  index: -1
+S2_4
+  rotate: false
+  xy: 707, 295
+  size: 703, 291
+  orig: 703, 291
+  offset: 0, 0
+  index: -1
+S2_5
+  rotate: false
+  xy: 1932, 795
+  size: 703, 291
+  orig: 703, 291
+  offset: 0, 0
+  index: -1
+S2_6
+  rotate: false
+  xy: 707, 2
+  size: 703, 291
+  orig: 703, 291
+  offset: 0, 0
+  index: -1
+Shine
+  rotate: true
+  xy: 1932, 766
+  size: 27, 439
+  orig: 27, 439
+  offset: 0, 0
+  index: -1
+Smoke (2)
+  rotate: false
+  xy: 2624, 284
+  size: 168, 165
+  orig: 168, 165
+  offset: 0, 0
+  index: -1
+Tyre1
+  rotate: false
+  xy: 1412, 30
+  size: 246, 246
+  orig: 246, 246
+  offset: 0, 0
+  index: -1

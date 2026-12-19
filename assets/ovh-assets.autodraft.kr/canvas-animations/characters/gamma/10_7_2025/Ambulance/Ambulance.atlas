@@ -1,0 +1,167 @@
+
+Ambulance.png
+size: 2908,1664
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: true
+  xy: 2613, 237
+  size: 167, 226
+  orig: 167, 226
+  offset: 0, 0
+  index: -1
+2
+  rotate: false
+  xy: 2426, 9
+  size: 167, 226
+  orig: 167, 226
+  offset: 0, 0
+  index: -1
+Back
+  rotate: true
+  xy: 868, 312
+  size: 1348, 864
+  orig: 1348, 864
+  offset: 0, 0
+  index: -1
+Body
+  rotate: true
+  xy: 2, 312
+  size: 1348, 864
+  orig: 1348, 864
+  offset: 0, 0
+  index: -1
+Effect
+  rotate: true
+  xy: 1734, 1556
+  size: 104, 28
+  orig: 104, 28
+  offset: 0, 0
+  index: -1
+S1_1
+  rotate: false
+  xy: 2, 2
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_2
+  rotate: false
+  xy: 305, 2
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_3
+  rotate: false
+  xy: 608, 2
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_4
+  rotate: false
+  xy: 911, 2
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_5
+  rotate: false
+  xy: 1214, 2
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_6
+  rotate: false
+  xy: 1517, 2
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_7
+  rotate: true
+  xy: 2525, 1359
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_8
+  rotate: false
+  xy: 1820, 61
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_9
+  rotate: false
+  xy: 2123, 61
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S2_1
+  rotate: false
+  xy: 1820, 1369
+  size: 703, 291
+  orig: 703, 291
+  offset: 0, 0
+  index: -1
+S2_2
+  rotate: false
+  xy: 1820, 1076
+  size: 703, 291
+  orig: 703, 291
+  offset: 0, 0
+  index: -1
+S2_3
+  rotate: true
+  xy: 1734, 371
+  size: 703, 291
+  orig: 703, 291
+  offset: 0, 0
+  index: -1
+S2_4
+  rotate: true
+  xy: 2027, 371
+  size: 703, 291
+  orig: 703, 291
+  offset: 0, 0
+  index: -1
+S2_5
+  rotate: true
+  xy: 2320, 371
+  size: 703, 291
+  orig: 703, 291
+  offset: 0, 0
+  index: -1
+S2_6
+  rotate: true
+  xy: 2613, 654
+  size: 703, 291
+  orig: 703, 291
+  offset: 0, 0
+  index: -1
+Shine
+  rotate: false
+  xy: 1764, 1221
+  size: 27, 439
+  orig: 27, 439
+  offset: 0, 0
+  index: -1
+Smoke (2)
+  rotate: true
+  xy: 2595, 67
+  size: 168, 165
+  orig: 168, 165
+  offset: 0, 0
+  index: -1
+Tyre1
+  rotate: false
+  xy: 2613, 406
+  size: 246, 246
+  orig: 246, 246
+  offset: 0, 0
+  index: -1
