@@ -1,0 +1,935 @@
+{
+  "scenes": [
+    {
+      "id": "Fswi",
+      "layers": [
+        {
+          "id": "5b9m",
+          "name": "Village_Man_15",
+          "type": "SPINE",
+          "dimensions": {
+            "width": 853.3333333333333,
+            "height": 480
+          },
+          "atlasUrl": "https://assets.autodraft.in/canvas-animations/characters/gamma/17_7_2025/Village_Man_15/Village_Man_15.atlas",
+          "jsonUrl": "https://assets.autodraft.in/canvas-animations/characters/gamma/17_7_2025/Village_Man_15/Village_Man_15.json",
+          "pngUrl": "https://assets.autodraft.in/canvas-animations/characters/gamma/17_7_2025/Village_Man_15/Village_Man_15.webp",
+          "timeline": {
+            "animations": [
+              {
+                "id": "Yysd",
+                "name": "Idle",
+                "delay": 4.17,
+                "duration": 3.84,
+                "secondary": null,
+                "tertiary": null,
+                "quaternary": null,
+                "quaternary1": null,
+                "quaternary2": null,
+                "quaternary3": null,
+                "quinary": "Eyeblink",
+                "lerpEnabled": false,
+                "nodes": [
+                  {
+                    "animationName": "Idle",
+                    "position": {
+                      "x": 296.1800141699796,
+                      "y": 447.98514216391885
+                    },
+                    "scale": 1.5557865380145008,
+                    "type": "START",
+                    "flipX": true,
+                    "flipY": false,
+                    "rotation": 0,
+                    "locked": false,
+                    "id": "eJKw"
+                  },
+                  {
+                    "animationName": "Idle",
+                    "position": {
+                      "x": 296.1800141699796,
+                      "y": 447.98514216391885
+                    },
+                    "scale": 1.5557865380145008,
+                    "type": "END",
+                    "flipX": true,
+                    "flipY": false,
+                    "rotation": 0,
+                    "locked": false,
+                    "id": "jqAD"
+                  }
+                ],
+                "speed": 1,
+                "offset": 0.48,
+                "isDeleted": false,
+                "accessories": [],
+                "shadowEnabled": false,
+                "shadowOpacity": 1,
+                "shadowOffset": {
+                  "x": 0,
+                  "y": 0,
+                  "rotation": 0,
+                  "scale": 1
+                },
+                "opacity": 1,
+                "premium": false,
+                "lipSyncEnabled": false,
+                "eyeblinkEnabled": true,
+                "boneFollowerManager": {
+                  "followers": [],
+                  "following": null
+                },
+                "actions": {
+                  "start": null,
+                  "end": null
+                }
+              },
+              {
+                "id": "JbER",
+                "name": "Talking_New",
+                "delay": 0,
+                "duration": 4.17,
+                "secondary": null,
+                "tertiary": null,
+                "quaternary": null,
+                "quaternary1": null,
+                "quaternary2": null,
+                "quaternary3": null,
+                "quinary": "Eyeblink",
+                "lerpEnabled": false,
+                "nodes": [
+                  {
+                    "animationName": "Idle",
+                    "position": {
+                      "x": 296.1800141699796,
+                      "y": 447.98514216391885
+                    },
+                    "scale": 1.5557865380145008,
+                    "type": "START",
+                    "flipX": true,
+                    "flipY": false,
+                    "rotation": 0,
+                    "locked": false,
+                    "id": "eJKw"
+                  },
+                  {
+                    "animationName": "Idle",
+                    "position": {
+                      "x": 296.1800141699796,
+                      "y": 447.98514216391885
+                    },
+                    "scale": 1.5557865380145008,
+                    "type": "END",
+                    "flipX": true,
+                    "flipY": false,
+                    "rotation": 0,
+                    "locked": false,
+                    "id": "jqAD"
+                  }
+                ],
+                "speed": 1,
+                "offset": 0,
+                "isDeleted": false,
+                "accessories": [],
+                "shadowEnabled": false,
+                "shadowOpacity": 1,
+                "shadowOffset": {
+                  "x": 0,
+                  "y": 0,
+                  "rotation": 0,
+                  "scale": 1
+                },
+                "opacity": 1,
+                "premium": false,
+                "lipSyncEnabled": false,
+                "eyeblinkEnabled": true,
+                "boneFollowerManager": {
+                  "followers": [],
+                  "following": null
+                },
+                "actions": {
+                  "start": null,
+                  "end": null
+                }
+              },
+              {
+                "id": "HIyc",
+                "name": "Talking_3",
+                "delay": 8.01,
+                "duration": 2.16,
+                "secondary": null,
+                "tertiary": null,
+                "quaternary": null,
+                "quaternary1": null,
+                "quaternary2": null,
+                "quaternary3": null,
+                "quinary": "Eyeblink",
+                "lerpEnabled": false,
+                "nodes": [
+                  {
+                    "animationName": "Idle",
+                    "position": {
+                      "x": 296.1800141699796,
+                      "y": 447.98514216391885
+                    },
+                    "scale": 1.5557865380145008,
+                    "type": "START",
+                    "flipX": true,
+                    "flipY": false,
+                    "rotation": 0,
+                    "locked": false,
+                    "id": "eJKw"
+                  },
+                  {
+                    "animationName": "Idle",
+                    "position": {
+                      "x": 296.1800141699796,
+                      "y": 447.98514216391885
+                    },
+                    "scale": 1.5557865380145008,
+                    "type": "END",
+                    "flipX": true,
+                    "flipY": false,
+                    "rotation": 0,
+                    "locked": false,
+                    "id": "jqAD"
+                  }
+                ],
+                "speed": 1,
+                "offset": 0.32,
+                "isDeleted": false,
+                "accessories": [],
+                "shadowEnabled": false,
+                "shadowOpacity": 1,
+                "shadowOffset": {
+                  "x": 0,
+                  "y": 0,
+                  "rotation": 0,
+                  "scale": 1
+                },
+                "opacity": 1,
+                "premium": false,
+                "lipSyncEnabled": false,
+                "eyeblinkEnabled": true,
+                "boneFollowerManager": {
+                  "followers": [],
+                  "following": null
+                },
+                "actions": {
+                  "start": null,
+                  "end": null
+                }
+              },
+              {
+                "id": "jHM1",
+                "name": "Talking_4",
+                "delay": 13.29,
+                "duration": 3.6,
+                "secondary": null,
+                "tertiary": null,
+                "quaternary": null,
+                "quaternary1": null,
+                "quaternary2": null,
+                "quaternary3": null,
+                "quinary": "Eyeblink",
+                "lerpEnabled": false,
+                "nodes": [
+                  {
+                    "animationName": "Idle",
+                    "position": {
+                      "x": 296.1800141699796,
+                      "y": 447.98514216391885
+                    },
+                    "scale": 1.5557865380145008,
+                    "type": "START",
+                    "flipX": true,
+                    "flipY": false,
+                    "rotation": 0,
+                    "locked": false,
+                    "id": "eJKw"
+                  },
+                  {
+                    "animationName": "Idle",
+                    "position": {
+                      "x": 296.1800141699796,
+                      "y": 447.98514216391885
+                    },
+                    "scale": 1.5557865380145008,
+                    "type": "END",
+                    "flipX": true,
+                    "flipY": false,
+                    "rotation": 0,
+                    "locked": false,
+                    "id": "jqAD"
+                  }
+                ],
+                "speed": 1,
+                "offset": 0.6,
+                "isDeleted": false,
+                "accessories": [],
+                "shadowEnabled": false,
+                "shadowOpacity": 1,
+                "shadowOffset": {
+                  "x": 0,
+                  "y": 0,
+                  "rotation": 0,
+                  "scale": 1
+                },
+                "opacity": 1,
+                "premium": false,
+                "lipSyncEnabled": false,
+                "eyeblinkEnabled": true,
+                "boneFollowerManager": {
+                  "followers": [],
+                  "following": null
+                },
+                "actions": {
+                  "start": null,
+                  "end": null
+                }
+              },
+              {
+                "id": "heR-",
+                "name": "Idle_Smiling",
+                "delay": 10.17,
+                "duration": 3.12,
+                "secondary": null,
+                "tertiary": null,
+                "quaternary": null,
+                "quaternary1": null,
+                "quaternary2": null,
+                "quaternary3": null,
+                "quinary": "Eyeblink",
+                "lerpEnabled": false,
+                "nodes": [
+                  {
+                    "animationName": "Idle",
+                    "position": {
+                      "x": 296.1800141699796,
+                      "y": 447.98514216391885
+                    },
+                    "scale": 1.5557865380145008,
+                    "type": "START",
+                    "flipX": true,
+                    "flipY": false,
+                    "rotation": 0,
+                    "locked": false,
+                    "id": "eJKw"
+                  },
+                  {
+                    "animationName": "Idle",
+                    "position": {
+                      "x": 296.1800141699796,
+                      "y": 447.98514216391885
+                    },
+                    "scale": 1.5557865380145008,
+                    "type": "END",
+                    "flipX": true,
+                    "flipY": false,
+                    "rotation": 0,
+                    "locked": false,
+                    "id": "jqAD"
+                  }
+                ],
+                "speed": 1,
+                "offset": 0.48,
+                "isDeleted": false,
+                "accessories": [],
+                "shadowEnabled": false,
+                "shadowOpacity": 1,
+                "shadowOffset": {
+                  "x": 0,
+                  "y": 0,
+                  "rotation": 0,
+                  "scale": 1
+                },
+                "opacity": 1,
+                "premium": false,
+                "lipSyncEnabled": false,
+                "eyeblinkEnabled": true,
+                "boneFollowerManager": {
+                  "followers": [],
+                  "following": null
+                },
+                "actions": {
+                  "start": null,
+                  "end": null
+                }
+              }
+            ]
+          },
+          "ikUrl": "https://assets.autodraft.in/canvas-animations/characters/gamma/17_7_2025/Village_Man_15/Village_Man_15_new_ik.json",
+          "charData": {
+            "name": "Village_Man_15",
+            "id": "690220",
+            "thumbnail": "https://assets.autodraft.in/canvas-animations/characters/gamma/17_7_2025/Village_Man_15/thumbnail/Village_Man_15.webp",
+            "jsonUrl": "https://assets.autodraft.in/canvas-animations/characters/gamma/17_7_2025/Village_Man_15/Village_Man_15.json",
+            "atlasUrl": "https://assets.autodraft.in/canvas-animations/characters/gamma/17_7_2025/Village_Man_15/Village_Man_15.atlas",
+            "pngUrl": "https://assets.autodraft.in/canvas-animations/characters/gamma/17_7_2025/Village_Man_15/Village_Man_15.webp"
+          },
+          "locked": false,
+          "characterStructure": {
+            "characterId": 690220,
+            "structureId": 530092,
+            "pose": "front-side"
+          },
+          "visible": true,
+          "isDeleted": false,
+          "trackIndex": 0,
+          "firstIndex": 0,
+          "secondIndex": 0,
+          "shadowFollowerManager": {
+            "followers": [
+              {
+                "followerId": "shadow",
+                "boneName": "root"
+              }
+            ],
+            "following": null
+          }
+        },
+        {
+          "id": "ljk_",
+          "name": "Old_Women_1",
+          "type": "SPINE",
+          "dimensions": {
+            "width": 853.3333333333333,
+            "height": 480
+          },
+          "atlasUrl": "https://assets.autodraft.in/canvas-animations/characters/gamma/25-03-26-fix/8_11_2025/Old_Women_1/Old_Women_1.atlas",
+          "jsonUrl": "https://assets.autodraft.in/canvas-animations/characters/gamma/25-03-26-fix/8_11_2025/Old_Women_1/Old_Women_1.json",
+          "pngUrl": "https://assets.autodraft.in/canvas-animations/characters/gamma/25-03-26-fix/8_11_2025/Old_Women_1/Old_Women_1.webp",
+          "timeline": {
+            "animations": [
+              {
+                "id": "yPY_",
+                "name": "Idle",
+                "delay": 0,
+                "duration": 4.17,
+                "secondary": null,
+                "tertiary": null,
+                "quaternary": null,
+                "quaternary1": null,
+                "quaternary2": null,
+                "quaternary3": null,
+                "quinary": "Eyeblink",
+                "lerpEnabled": false,
+                "nodes": [
+                  {
+                    "animationName": "Idle",
+                    "position": {
+                      "x": 500.6942996932105,
+                      "y": 442.70359231601236
+                    },
+                    "scale": 1.470206599519412,
+                    "type": "START",
+                    "flipX": false,
+                    "flipY": false,
+                    "rotation": 0,
+                    "locked": false,
+                    "id": "uoce"
+                  },
+                  {
+                    "animationName": "Idle",
+                    "position": {
+                      "x": 500.6942996932105,
+                      "y": 442.70359231601236
+                    },
+                    "scale": 1.470206599519412,
+                    "type": "END",
+                    "flipX": false,
+                    "flipY": false,
+                    "rotation": 0,
+                    "locked": false,
+                    "id": "Gb3A"
+                  }
+                ],
+                "speed": 1,
+                "offset": 0,
+                "isDeleted": false,
+                "accessories": [],
+                "shadowEnabled": false,
+                "shadowOpacity": 1,
+                "shadowOffset": {
+                  "x": 0,
+                  "y": 0,
+                  "rotation": 0,
+                  "scale": 1
+                },
+                "opacity": 1,
+                "premium": false,
+                "lipSyncEnabled": false,
+                "eyeblinkEnabled": true,
+                "boneFollowerManager": {
+                  "followers": [],
+                  "following": null
+                },
+                "actions": {
+                  "start": null,
+                  "end": null
+                }
+              },
+              {
+                "id": "A4A5",
+                "name": "Talking_3",
+                "delay": 4.17,
+                "duration": 3.84,
+                "secondary": null,
+                "tertiary": null,
+                "quaternary": null,
+                "quaternary1": null,
+                "quaternary2": null,
+                "quaternary3": null,
+                "quinary": "Eyeblink",
+                "lerpEnabled": false,
+                "nodes": [
+                  {
+                    "animationName": "Idle",
+                    "position": {
+                      "x": 545.8017215682105,
+                      "y": 444.0707815693226
+                    },
+                    "scale": 1.470206599519412,
+                    "type": "START",
+                    "flipX": false,
+                    "flipY": false,
+                    "rotation": 0,
+                    "locked": false,
+                    "id": "uoce"
+                  },
+                  {
+                    "animationName": "Idle",
+                    "position": {
+                      "x": 500.6942996932105,
+                      "y": 442.70359231601236
+                    },
+                    "scale": 1.470206599519412,
+                    "type": "END",
+                    "flipX": false,
+                    "flipY": false,
+                    "rotation": 0,
+                    "locked": false,
+                    "id": "Gb3A"
+                  }
+                ],
+                "speed": 1,
+                "offset": 0.48,
+                "isDeleted": false,
+                "accessories": [],
+                "shadowEnabled": false,
+                "shadowOpacity": 1,
+                "shadowOffset": {
+                  "x": 0,
+                  "y": 0,
+                  "rotation": 0,
+                  "scale": 1
+                },
+                "opacity": 1,
+                "premium": false,
+                "lipSyncEnabled": false,
+                "eyeblinkEnabled": true,
+                "boneFollowerManager": {
+                  "followers": [],
+                  "following": null
+                },
+                "actions": {
+                  "start": null,
+                  "end": null
+                }
+              },
+              {
+                "id": "Wtza",
+                "name": "Idle",
+                "delay": 8.01,
+                "duration": 2.16,
+                "secondary": null,
+                "tertiary": null,
+                "quaternary": null,
+                "quaternary1": null,
+                "quaternary2": null,
+                "quaternary3": null,
+                "quinary": "Eyeblink",
+                "lerpEnabled": false,
+                "nodes": [
+                  {
+                    "animationName": "Idle",
+                    "position": {
+                      "x": 560.4306278182104,
+                      "y": 447.62547362792924
+                    },
+                    "scale": 1.470206599519412,
+                    "type": "START",
+                    "flipX": false,
+                    "flipY": false,
+                    "rotation": 0,
+                    "locked": false,
+                    "id": "uoce"
+                  },
+                  {
+                    "animationName": "Idle",
+                    "position": {
+                      "x": 500.6942996932105,
+                      "y": 442.70359231601236
+                    },
+                    "scale": 1.470206599519412,
+                    "type": "END",
+                    "flipX": false,
+                    "flipY": false,
+                    "rotation": 0,
+                    "locked": false,
+                    "id": "Gb3A"
+                  }
+                ],
+                "speed": 1,
+                "offset": 0.32,
+                "isDeleted": false,
+                "accessories": [],
+                "shadowEnabled": false,
+                "shadowOpacity": 1,
+                "shadowOffset": {
+                  "x": 0,
+                  "y": 0,
+                  "rotation": 0,
+                  "scale": 1
+                },
+                "opacity": 1,
+                "premium": false,
+                "lipSyncEnabled": false,
+                "eyeblinkEnabled": true,
+                "boneFollowerManager": {
+                  "followers": [],
+                  "following": null
+                },
+                "actions": {
+                  "start": null,
+                  "end": null
+                }
+              },
+              {
+                "id": "SFCu",
+                "name": "Talking_New",
+                "delay": 10.17,
+                "duration": 3.12,
+                "secondary": null,
+                "tertiary": null,
+                "quaternary": null,
+                "quaternary1": null,
+                "quaternary2": null,
+                "quaternary3": null,
+                "quinary": "Eyeblink",
+                "lerpEnabled": false,
+                "nodes": [
+                  {
+                    "animationName": "Idle",
+                    "position": {
+                      "x": 500.6942996932105,
+                      "y": 442.70359231601236
+                    },
+                    "scale": 1.470206599519412,
+                    "type": "START",
+                    "flipX": false,
+                    "flipY": false,
+                    "rotation": 0,
+                    "locked": false,
+                    "id": "uoce"
+                  },
+                  {
+                    "animationName": "Idle",
+                    "position": {
+                      "x": 500.6942996932105,
+                      "y": 442.70359231601236
+                    },
+                    "scale": 1.470206599519412,
+                    "type": "END",
+                    "flipX": false,
+                    "flipY": false,
+                    "rotation": 0,
+                    "locked": false,
+                    "id": "Gb3A"
+                  }
+                ],
+                "speed": 1,
+                "offset": 0.48,
+                "isDeleted": false,
+                "accessories": [],
+                "shadowEnabled": false,
+                "shadowOpacity": 1,
+                "shadowOffset": {
+                  "x": 0,
+                  "y": 0,
+                  "rotation": 0,
+                  "scale": 1
+                },
+                "opacity": 1,
+                "premium": false,
+                "lipSyncEnabled": false,
+                "eyeblinkEnabled": true,
+                "boneFollowerManager": {
+                  "followers": [],
+                  "following": null
+                },
+                "actions": {
+                  "start": null,
+                  "end": null
+                }
+              },
+              {
+                "id": "Vhro",
+                "name": "Idle2",
+                "delay": 13.29,
+                "duration": 3.6,
+                "secondary": null,
+                "tertiary": null,
+                "quaternary": null,
+                "quaternary1": null,
+                "quaternary2": null,
+                "quaternary3": null,
+                "quinary": "Eyeblink",
+                "lerpEnabled": false,
+                "nodes": [
+                  {
+                    "animationName": "Idle",
+                    "position": {
+                      "x": 500.6942996932105,
+                      "y": 442.70359231601236
+                    },
+                    "scale": 1.470206599519412,
+                    "type": "START",
+                    "flipX": false,
+                    "flipY": false,
+                    "rotation": 0,
+                    "locked": false,
+                    "id": "uoce"
+                  },
+                  {
+                    "animationName": "Idle",
+                    "position": {
+                      "x": 500.6942996932105,
+                      "y": 442.70359231601236
+                    },
+                    "scale": 1.470206599519412,
+                    "type": "END",
+                    "flipX": false,
+                    "flipY": false,
+                    "rotation": 0,
+                    "locked": false,
+                    "id": "Gb3A"
+                  }
+                ],
+                "speed": 1,
+                "offset": 0.6,
+                "isDeleted": false,
+                "accessories": [],
+                "shadowEnabled": false,
+                "shadowOpacity": 1,
+                "shadowOffset": {
+                  "x": 0,
+                  "y": 0,
+                  "rotation": 0,
+                  "scale": 1
+                },
+                "opacity": 1,
+                "premium": false,
+                "lipSyncEnabled": false,
+                "eyeblinkEnabled": true,
+                "boneFollowerManager": {
+                  "followers": [],
+                  "following": null
+                },
+                "actions": {
+                  "start": null,
+                  "end": null
+                }
+              }
+            ]
+          },
+          "ikUrl": "https://assets.autodraft.in/canvas-animations/characters/gamma/8_11_2025/Old_Women_1/Old_Women_1_ik.json",
+          "charData": {
+            "name": "Old_Women_1",
+            "id": "674350",
+            "thumbnail": "https://assets.autodraft.in/canvas-animations/characters/gamma/8_11_2025/Old_Women_1/thumbnail/Old_Women_1.webp",
+            "jsonUrl": "https://assets.autodraft.in/canvas-animations/characters/gamma/25-03-26-fix/8_11_2025/Old_Women_1/Old_Women_1.json",
+            "atlasUrl": "https://assets.autodraft.in/canvas-animations/characters/gamma/25-03-26-fix/8_11_2025/Old_Women_1/Old_Women_1.atlas",
+            "pngUrl": "https://assets.autodraft.in/canvas-animations/characters/gamma/25-03-26-fix/8_11_2025/Old_Women_1/Old_Women_1.webp"
+          },
+          "locked": false,
+          "characterStructure": {
+            "characterId": 674350,
+            "structureId": 530092,
+            "pose": "front-side"
+          },
+          "visible": true,
+          "isDeleted": false,
+          "trackIndex": 0,
+          "firstIndex": 0,
+          "secondIndex": 0,
+          "shadowFollowerManager": {
+            "followers": [
+              {
+                "followerId": "shadow",
+                "boneName": "root"
+              }
+            ],
+            "following": null
+          }
+        }
+      ],
+      "bgLayers": [],
+      "audioLayers": [],
+      "cameraLayers": [
+        {
+          "type": "CAMERA",
+          "id": "Y0X0",
+          "name": "Camera",
+          "cameras": [
+            {
+              "id": "6y4k",
+              "startTime": 0,
+              "duration": 4.17,
+              "nodeA": {
+                "x": 157.0521877036466,
+                "y": 123.25761584309993,
+                "scale": 2.8806382244800344,
+                "visible": true,
+                "label": "A"
+              },
+              "nodeB": {
+                "x": 0,
+                "y": 0,
+                "scale": 1.5,
+                "visible": false,
+                "label": "B"
+              },
+              "isDeleted": false,
+              "nodeBEnabled": false
+            },
+            {
+              "id": "hjgW",
+              "startTime": 4.17,
+              "duration": 3.84,
+              "nodeA": {
+                "x": 382.46945718667143,
+                "y": 147.248924507702,
+                "scale": 2.111384270004723,
+                "visible": false,
+                "label": "A"
+              },
+              "nodeB": {
+                "x": 0,
+                "y": 0,
+                "scale": 1.5,
+                "visible": false,
+                "label": "B"
+              },
+              "isDeleted": false,
+              "nodeBEnabled": false
+            },
+            {
+              "id": "-kb_",
+              "startTime": 8.01,
+              "duration": 2.16,
+              "nodeA": {
+                "x": 158.38297526041663,
+                "y": 141.8873236702144,
+                "scale": 2.0776367187500004,
+                "visible": false,
+                "label": "A"
+              },
+              "nodeB": {
+                "x": 0,
+                "y": 0,
+                "scale": 1.5,
+                "visible": false,
+                "label": "B"
+              },
+              "isDeleted": false,
+              "nodeBEnabled": false
+            },
+            {
+              "id": "0B9j",
+              "startTime": 10.17,
+              "duration": 3.12,
+              "nodeA": {
+                "x": 157.0521877036466,
+                "y": 123.25761584309993,
+                "scale": 2.8806382244800344,
+                "visible": false,
+                "label": "A"
+              },
+              "nodeB": {
+                "x": 0,
+                "y": 0,
+                "scale": 1.5,
+                "visible": false,
+                "label": "B"
+              },
+              "isDeleted": false,
+              "nodeBEnabled": false
+            },
+            {
+              "id": "u3eW",
+              "startTime": 13.29,
+              "duration": 3.6,
+              "nodeA": {
+                "x": 157.0521877036466,
+                "y": 123.25761584309993,
+                "scale": 2.8806382244800344,
+                "visible": false,
+                "label": "A"
+              },
+              "nodeB": {
+                "x": 181.52766123328183,
+                "y": 135.85400599719605,
+                "scale": 2.5393799832818926,
+                "visible": false,
+                "label": "B"
+              },
+              "isDeleted": false,
+              "nodeBEnabled": true
+            }
+          ],
+          "visible": true,
+          "isDeleted": false,
+          "trackIndex": 0
+        }
+      ],
+      "vehicleLayers": [],
+      "transitionLayers": [],
+      "textLayers": [],
+      "bgTransitions": [],
+      "drawOrder": [
+        [
+          "5b9m"
+        ],
+        [
+          "ljk_"
+        ],
+        [
+          "Y0X0"
+        ]
+      ],
+      "commandManager": {
+        "undoStack": [],
+        "redoStack": []
+      },
+      "canvasAspectRatio": 1.7777777777777777,
+      "time": 0,
+      "duration": 99.96,
+      "maxDuration": 16.92
+    }
+  ],
+  "time": 0,
+  "duration": 99.96,
+  "version": "7.0",
+  "baseDimension": 480,
+  "counter": "tml9",
+  "canvasAspectRatio": 1.7777777777777777,
+  "timestamp": 1777361354313,
+  "userId": null,
+  "projectId": null,
+  "currentSceneId": "Fswi",
+  "sceneTransitions": [],
+  "watermarkSrc": null,
+  "watermarkCorner": "topLeft",
+  "watermarkText": ""
+}

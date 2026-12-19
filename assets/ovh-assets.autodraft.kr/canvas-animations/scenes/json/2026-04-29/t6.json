@@ -1,0 +1,222 @@
+{
+  "scenes": [
+    {
+      "id": "M-rL",
+      "layers": [],
+      "bgLayers": [],
+      "audioLayers": [],
+      "cameraLayers": [],
+      "vehicleLayers": [],
+      "transitionLayers": [],
+      "textLayers": [
+        {
+          "type": "TEXT",
+          "id": "G8qM",
+          "name": "Text",
+          "text": "",
+          "timeline": {
+            "animations": [
+              {
+                "id": "idH_",
+                "startTime": 0,
+                "endTime": 4.08,
+                "lerpEnabled": false,
+                "nodes": [
+                  {
+                    "position": {
+                      "x": 414.7311197916666,
+                      "y": 197.54295790452375
+                    },
+                    "scaleX": 1.45,
+                    "scaleY": 1.45,
+                    "type": "START"
+                  },
+                  {
+                    "position": {
+                      "x": 321.16666666666663,
+                      "y": 256
+                    },
+                    "scaleX": 1.45,
+                    "scaleY": 1.45,
+                    "type": "END"
+                  }
+                ],
+                "intensity": 1,
+                "color": {
+                  "r": 67,
+                  "g": 67,
+                  "b": 67
+                },
+                "bold": true,
+                "italic": true,
+                "justify": "center",
+                "fontFamily": "Arial",
+                "text": "Autodraft",
+                "opacity": 0.001,
+                "fontOpacity": 1,
+                "bgColor": {
+                  "r": 255,
+                  "g": 255,
+                  "b": 255
+                },
+                "borderColor": {
+                  "r": 0,
+                  "g": 0,
+                  "b": 0
+                },
+                "borderWidth": 0,
+                "borderRadius": 0,
+                "strokeColor": {
+                  "r": 0,
+                  "g": 0,
+                  "b": 0
+                },
+                "strokeThickness": 0,
+                "strokeJoin": "miter",
+                "strokeMiterLimit": 10,
+                "dropShadow": false,
+                "dropShadowColor": {
+                  "r": 0,
+                  "g": 0,
+                  "b": 0
+                },
+                "dropShadowAlpha": 1,
+                "dropShadowAngle": 30,
+                "dropShadowBlur": 0,
+                "dropShadowDistance": 5,
+                "isDeleted": false,
+                "actions": {
+                  "start": {
+                    "name": "zoomInUp",
+                    "duration": 1
+                  },
+                  "end": null
+                }
+              }
+            ]
+          },
+          "locked": false
+        },
+        {
+          "type": "TEXT",
+          "id": "jIul",
+          "name": "Text",
+          "text": "",
+          "timeline": {
+            "animations": [
+              {
+                "id": "Jic6",
+                "startTime": 0.46,
+                "endTime": 4.08,
+                "lerpEnabled": false,
+                "nodes": [
+                  {
+                    "position": {
+                      "x": 414.5846354166666,
+                      "y": 255.3067038568817
+                    },
+                    "scaleX": 0.6833333333333333,
+                    "scaleY": 0.6833333333333333,
+                    "type": "START"
+                  },
+                  {
+                    "position": {
+                      "x": 321.16666666666663,
+                      "y": 256
+                    },
+                    "scaleX": 0.6833333333333333,
+                    "scaleY": 0.6833333333333333,
+                    "type": "END"
+                  }
+                ],
+                "intensity": 1,
+                "color": {
+                  "r": 0,
+                  "g": 0,
+                  "b": 0
+                },
+                "bold": false,
+                "italic": false,
+                "justify": "center",
+                "fontFamily": "Arial",
+                "text": "AI Animation Platform",
+                "opacity": 0.001,
+                "fontOpacity": 1,
+                "bgColor": {
+                  "r": 255,
+                  "g": 255,
+                  "b": 255
+                },
+                "borderColor": {
+                  "r": 0,
+                  "g": 0,
+                  "b": 0
+                },
+                "borderWidth": 0,
+                "borderRadius": 0,
+                "strokeColor": {
+                  "r": 0,
+                  "g": 0,
+                  "b": 0
+                },
+                "strokeThickness": 0,
+                "strokeJoin": "miter",
+                "strokeMiterLimit": 10,
+                "dropShadow": false,
+                "dropShadowColor": {
+                  "r": 0,
+                  "g": 0,
+                  "b": 0
+                },
+                "dropShadowAlpha": 1,
+                "dropShadowAngle": 30,
+                "dropShadowBlur": 0,
+                "dropShadowDistance": 5,
+                "isDeleted": false,
+                "actions": {
+                  "start": {
+                    "name": "ZoomInUp",
+                    "duration": 1
+                  },
+                  "end": null
+                }
+              }
+            ]
+          },
+          "locked": false
+        }
+      ],
+      "bgTransitions": [],
+      "drawOrder": [
+        [
+          "G8qM"
+        ],
+        [
+          "jIul"
+        ]
+      ],
+      "commandManager": {
+        "undoStack": [],
+        "redoStack": []
+      },
+      "canvasAspectRatio": 1.7777777777777777,
+      "time": 2.52,
+      "duration": 99.96,
+      "maxDuration": 4.08
+    }
+  ],
+  "time": 0,
+  "duration": 99.96,
+  "version": "7.0",
+  "baseDimension": 480,
+  "counter": "Gj3g",
+  "canvasAspectRatio": 1.7777777777777777,
+  "timestamp": 1777466240765,
+  "userId": null,
+  "projectId": null,
+  "currentSceneId": "M-rL",
+  "sceneTransitions": [],
+  "watermarkSrc": null,
+  "watermarkCorner": "topLeft",
+  "watermarkText": ""
+}

@@ -1,0 +1,1075 @@
+{
+  "scenes": [
+    {
+      "id": "CebE",
+      "layers": [
+        {
+          "id": "gGBe",
+          "name": "Village_Women_7",
+          "type": "SPINE",
+          "dimensions": {
+            "width": 853.3333333333333,
+            "height": 480
+          },
+          "atlasUrl": "https://assets.autodraft.in/canvas-animations/characters/gamma/1_9_2025/Village_Women_7/Village_Women_7.atlas",
+          "jsonUrl": "https://assets.autodraft.in/canvas-animations/characters/gamma/1_9_2025/Village_Women_7/Village_Women_7.json",
+          "pngUrl": "https://assets.autodraft.in/canvas-animations/characters/gamma/1_9_2025/Village_Women_7/Village_Women_7.webp",
+          "timeline": {
+            "animations": [
+              {
+                "id": "utEQ",
+                "name": "Idle",
+                "delay": 0,
+                "duration": 5.84,
+                "secondary": null,
+                "tertiary": null,
+                "quaternary": null,
+                "quaternary1": null,
+                "quaternary2": null,
+                "quaternary3": null,
+                "quinary": null,
+                "lerpEnabled": false,
+                "nodes": [
+                  {
+                    "animationName": "Idle",
+                    "position": {
+                      "x": 784.7998337048288,
+                      "y": 493.0230637837659
+                    },
+                    "scale": 2.0418535088318928,
+                    "type": "START",
+                    "flipX": true,
+                    "flipY": false,
+                    "rotation": 0,
+                    "locked": false,
+                    "id": "AOt6"
+                  },
+                  {
+                    "animationName": "Idle",
+                    "position": {
+                      "x": 783.4619430798288,
+                      "y": 496.70960039742965
+                    },
+                    "scale": 2.0418535088318928,
+                    "type": "END",
+                    "flipX": true,
+                    "flipY": false,
+                    "rotation": 0,
+                    "locked": false,
+                    "id": "yfuy"
+                  }
+                ],
+                "speed": 1,
+                "offset": 0,
+                "isDeleted": false,
+                "accessories": [],
+                "shadowEnabled": false,
+                "shadowOpacity": 1,
+                "shadowOffset": {
+                  "x": 0,
+                  "y": 0,
+                  "rotation": 0,
+                  "scale": 1
+                },
+                "opacity": 1,
+                "premium": false,
+                "lipSyncEnabled": false,
+                "eyeblinkEnabled": true,
+                "boneFollowerManager": {
+                  "followers": [],
+                  "following": null
+                },
+                "actions": {
+                  "start": null,
+                  "end": null
+                }
+              },
+              {
+                "id": "2LeV",
+                "name": "Idle",
+                "delay": 8.83,
+                "duration": 5.84,
+                "secondary": null,
+                "tertiary": null,
+                "quaternary": null,
+                "quaternary1": null,
+                "quaternary2": null,
+                "quaternary3": null,
+                "quinary": null,
+                "lerpEnabled": false,
+                "nodes": [
+                  {
+                    "animationName": "Idle",
+                    "position": {
+                      "x": 784.7998337048288,
+                      "y": 493.0230637837659
+                    },
+                    "scale": 2.0418535088318928,
+                    "type": "START",
+                    "flipX": true,
+                    "flipY": false,
+                    "rotation": 0,
+                    "locked": false,
+                    "id": "AOt6"
+                  },
+                  {
+                    "animationName": "Idle",
+                    "position": {
+                      "x": 783.4619430798288,
+                      "y": 496.70960039742965
+                    },
+                    "scale": 2.0418535088318928,
+                    "type": "END",
+                    "flipX": true,
+                    "flipY": false,
+                    "rotation": 0,
+                    "locked": false,
+                    "id": "yfuy"
+                  }
+                ],
+                "speed": 1,
+                "offset": 0,
+                "isDeleted": false,
+                "accessories": [],
+                "shadowEnabled": false,
+                "shadowOpacity": 1,
+                "shadowOffset": {
+                  "x": 0,
+                  "y": 0,
+                  "rotation": 0,
+                  "scale": 1
+                },
+                "opacity": 1,
+                "premium": false,
+                "lipSyncEnabled": false,
+                "eyeblinkEnabled": true,
+                "boneFollowerManager": {
+                  "followers": [],
+                  "following": null
+                },
+                "actions": {
+                  "start": null,
+                  "end": null
+                }
+              }
+            ]
+          },
+          "charData": {
+            "name": "Village_Women_7",
+            "id": "613110",
+            "thumbnail": "https://assets.autodraft.in/canvas-animations/characters/gamma/1_9_2025/Village_Women_7/thumbnail/Village_Women_7.webp",
+            "jsonUrl": "https://assets.autodraft.in/canvas-animations/characters/gamma/1_9_2025/Village_Women_7/Village_Women_7.json",
+            "atlasUrl": "https://assets.autodraft.in/canvas-animations/characters/gamma/1_9_2025/Village_Women_7/Village_Women_7.atlas",
+            "pngUrl": "https://assets.autodraft.in/canvas-animations/characters/gamma/1_9_2025/Village_Women_7/Village_Women_7.webp"
+          },
+          "locked": false,
+          "characterStructure": {
+            "characterId": 613110,
+            "structureId": 530061,
+            "pose": "back"
+          },
+          "visible": true,
+          "isDeleted": false,
+          "trackIndex": 0,
+          "firstIndex": 0,
+          "secondIndex": 0,
+          "shadowFollowerManager": {
+            "followers": [
+              {
+                "followerId": "shadow",
+                "boneName": "root"
+              }
+            ],
+            "following": null
+          }
+        },
+        {
+          "id": "kAOU",
+          "name": "Village_Man_11",
+          "type": "SPINE",
+          "dimensions": {
+            "width": 853.3333333333333,
+            "height": 480
+          },
+          "atlasUrl": "https://assets.autodraft.in/canvas-animations/characters/gamma/16_12_2025/Village_Man_11/Village_Man_11_Back.atlas",
+          "jsonUrl": "https://assets.autodraft.in/canvas-animations/characters/gamma/16_12_2025/Village_Man_11/Village_Man_11_Back.json",
+          "pngUrl": "https://assets.autodraft.in/canvas-animations/characters/gamma/16_12_2025/Village_Man_11/Village_Man_11_Back.webp",
+          "timeline": {
+            "animations": [
+              {
+                "id": "fEbO",
+                "name": "Idle",
+                "delay": 0,
+                "duration": 5.84,
+                "secondary": null,
+                "tertiary": null,
+                "quaternary": null,
+                "quaternary1": null,
+                "quaternary2": null,
+                "quaternary3": null,
+                "quinary": null,
+                "lerpEnabled": false,
+                "nodes": [
+                  {
+                    "animationName": "Idle",
+                    "position": {
+                      "x": 663.5713661403996,
+                      "y": 521.147417180384
+                    },
+                    "scale": 2.2898385908613528,
+                    "type": "START",
+                    "flipX": true,
+                    "flipY": false,
+                    "rotation": 0,
+                    "locked": false,
+                    "id": "SEb_"
+                  },
+                  {
+                    "animationName": "Idle",
+                    "position": {
+                      "x": 663.5713661403996,
+                      "y": 521.147417180384
+                    },
+                    "scale": 2.2898385908613528,
+                    "type": "END",
+                    "flipX": true,
+                    "flipY": false,
+                    "rotation": 0,
+                    "locked": false,
+                    "id": "0NoU"
+                  }
+                ],
+                "speed": 1,
+                "offset": 0,
+                "isDeleted": false,
+                "accessories": [],
+                "shadowEnabled": false,
+                "shadowOpacity": 1,
+                "shadowOffset": {
+                  "x": 0,
+                  "y": 0,
+                  "rotation": 0,
+                  "scale": 1
+                },
+                "opacity": 1,
+                "premium": false,
+                "lipSyncEnabled": false,
+                "eyeblinkEnabled": true,
+                "boneFollowerManager": {
+                  "followers": [],
+                  "following": null
+                },
+                "actions": {
+                  "start": null,
+                  "end": null
+                }
+              },
+              {
+                "id": "pXJ0",
+                "name": "Idle",
+                "delay": 8.83,
+                "duration": 5.84,
+                "secondary": null,
+                "tertiary": null,
+                "quaternary": null,
+                "quaternary1": null,
+                "quaternary2": null,
+                "quaternary3": null,
+                "quinary": null,
+                "lerpEnabled": false,
+                "nodes": [
+                  {
+                    "animationName": "Idle",
+                    "position": {
+                      "x": 663.5713661403996,
+                      "y": 521.147417180384
+                    },
+                    "scale": 2.2898385908613528,
+                    "type": "START",
+                    "flipX": true,
+                    "flipY": false,
+                    "rotation": 0,
+                    "locked": false,
+                    "id": "SEb_"
+                  },
+                  {
+                    "animationName": "Idle",
+                    "position": {
+                      "x": 663.5713661403996,
+                      "y": 521.147417180384
+                    },
+                    "scale": 2.2898385908613528,
+                    "type": "END",
+                    "flipX": true,
+                    "flipY": false,
+                    "rotation": 0,
+                    "locked": false,
+                    "id": "0NoU"
+                  }
+                ],
+                "speed": 1,
+                "offset": 0,
+                "isDeleted": false,
+                "accessories": [],
+                "shadowEnabled": false,
+                "shadowOpacity": 1,
+                "shadowOffset": {
+                  "x": 0,
+                  "y": 0,
+                  "rotation": 0,
+                  "scale": 1
+                },
+                "opacity": 1,
+                "premium": false,
+                "lipSyncEnabled": false,
+                "eyeblinkEnabled": true,
+                "boneFollowerManager": {
+                  "followers": [],
+                  "following": null
+                },
+                "actions": {
+                  "start": null,
+                  "end": null
+                }
+              }
+            ]
+          },
+          "charData": {
+            "name": "Village_Man_11",
+            "id": "700422",
+            "thumbnail": "https://assets.autodraft.in/canvas-animations/characters/gamma/10_7_2025/Village_Man_11/thumbnail/Village_Man_11.webp",
+            "jsonUrl": "https://assets.autodraft.in/canvas-animations/characters/gamma/16_12_2025/Village_Man_11/Village_Man_11_Back.json",
+            "atlasUrl": "https://assets.autodraft.in/canvas-animations/characters/gamma/16_12_2025/Village_Man_11/Village_Man_11_Back.atlas",
+            "pngUrl": "https://assets.autodraft.in/canvas-animations/characters/gamma/16_12_2025/Village_Man_11/Village_Man_11_Back.webp"
+          },
+          "locked": false,
+          "characterStructure": {
+            "characterId": 700422,
+            "structureId": 530061,
+            "pose": "back"
+          },
+          "visible": true,
+          "isDeleted": false,
+          "trackIndex": 0,
+          "firstIndex": 0,
+          "secondIndex": 0,
+          "shadowFollowerManager": {
+            "followers": [
+              {
+                "followerId": "shadow",
+                "boneName": "root"
+              }
+            ],
+            "following": null
+          }
+        },
+        {
+          "id": "TxY_",
+          "name": "Village_Man_3",
+          "type": "SPINE",
+          "dimensions": {
+            "width": 853.3333333333333,
+            "height": 480
+          },
+          "atlasUrl": "https://assets.autodraft.in/canvas-animations/characters/gamma/1_7_2025/Village_Man3/Village_Man3.atlas",
+          "jsonUrl": "https://assets.autodraft.in/canvas-animations/characters/gamma/1_7_2025/Village_Man3/Village_Man3.json",
+          "pngUrl": "https://assets.autodraft.in/canvas-animations/characters/gamma/1_7_2025/Village_Man3/Village_Man3.webp",
+          "timeline": {
+            "animations": [
+              {
+                "id": "3dpt",
+                "name": "Idle",
+                "delay": 0,
+                "duration": 5.84,
+                "secondary": "Angry_Lipsing_Expression",
+                "tertiary": "Lipsing_Loop_No_Movement",
+                "quaternary": "Talking_New_Hand_Part",
+                "quaternary1": null,
+                "quaternary2": null,
+                "quaternary3": null,
+                "quinary": "Eyeblink",
+                "lerpEnabled": false,
+                "nodes": [
+                  {
+                    "animationName": "Idle",
+                    "position": {
+                      "x": 381.2586794946377,
+                      "y": 417.66429775099766
+                    },
+                    "scale": 1.4950918857759417,
+                    "type": "START",
+                    "flipX": true,
+                    "flipY": false,
+                    "rotation": 0,
+                    "locked": false,
+                    "id": "eNe2"
+                  },
+                  {
+                    "animationName": "Idle",
+                    "position": {
+                      "x": 381.2586794946377,
+                      "y": 417.66429775099766
+                    },
+                    "scale": 1.4950918857759417,
+                    "type": "END",
+                    "flipX": true,
+                    "flipY": false,
+                    "rotation": 0,
+                    "locked": false,
+                    "id": "J0KR"
+                  }
+                ],
+                "speed": 1,
+                "offset": 0,
+                "isDeleted": false,
+                "accessories": [],
+                "shadowEnabled": false,
+                "shadowOpacity": 1,
+                "shadowOffset": {
+                  "x": 0,
+                  "y": 0,
+                  "rotation": 0,
+                  "scale": 1
+                },
+                "opacity": 1,
+                "premium": false,
+                "lipSyncEnabled": false,
+                "eyeblinkEnabled": true,
+                "boneFollowerManager": {
+                  "followers": [],
+                  "following": null
+                },
+                "actions": {
+                  "start": null,
+                  "end": null
+                }
+              },
+              {
+                "id": "-IAW",
+                "name": "Idle",
+                "delay": 8.83,
+                "duration": 5.84,
+                "secondary": "Angry_Lipsing_Expression",
+                "tertiary": "Lipsing_Loop_No_Movement",
+                "quaternary": "Talking_New_Hand_Part",
+                "quaternary1": null,
+                "quaternary2": null,
+                "quaternary3": null,
+                "quinary": "Eyeblink",
+                "lerpEnabled": false,
+                "nodes": [
+                  {
+                    "animationName": "Idle",
+                    "position": {
+                      "x": 381.2586794946377,
+                      "y": 417.66429775099766
+                    },
+                    "scale": 1.4950918857759417,
+                    "type": "START",
+                    "flipX": true,
+                    "flipY": false,
+                    "rotation": 0,
+                    "locked": false,
+                    "id": "eNe2"
+                  },
+                  {
+                    "animationName": "Idle",
+                    "position": {
+                      "x": 381.2586794946377,
+                      "y": 417.66429775099766
+                    },
+                    "scale": 1.4950918857759417,
+                    "type": "END",
+                    "flipX": true,
+                    "flipY": false,
+                    "rotation": 0,
+                    "locked": false,
+                    "id": "J0KR"
+                  }
+                ],
+                "speed": 1,
+                "offset": 0,
+                "isDeleted": false,
+                "accessories": [],
+                "shadowEnabled": false,
+                "shadowOpacity": 1,
+                "shadowOffset": {
+                  "x": 0,
+                  "y": 0,
+                  "rotation": 0,
+                  "scale": 1
+                },
+                "opacity": 1,
+                "premium": false,
+                "lipSyncEnabled": false,
+                "eyeblinkEnabled": true,
+                "boneFollowerManager": {
+                  "followers": [],
+                  "following": null
+                },
+                "actions": {
+                  "start": null,
+                  "end": null
+                }
+              }
+            ]
+          },
+          "ikUrl": "https://assets.autodraft.in/canvas-animations/characters/gamma/1_7_2025/Village_Man3/Village_Man3_new_ik.json",
+          "charData": {
+            "name": "Village_Man_3",
+            "id": "360792",
+            "thumbnail": "https://assets.autodraft.in/canvas-animations/characters/gamma/1_7_2025/Village_Man3/thumbnail/Village_Man3.webp",
+            "jsonUrl": "https://assets.autodraft.in/canvas-animations/characters/gamma/1_7_2025/Village_Man3/Village_Man3.json",
+            "atlasUrl": "https://assets.autodraft.in/canvas-animations/characters/gamma/1_7_2025/Village_Man3/Village_Man3.atlas",
+            "pngUrl": "https://assets.autodraft.in/canvas-animations/characters/gamma/1_7_2025/Village_Man3/Village_Man3.webp"
+          },
+          "locked": false,
+          "characterStructure": {
+            "characterId": 360792,
+            "structureId": 530092,
+            "pose": "front-side"
+          },
+          "visible": true,
+          "isDeleted": false,
+          "trackIndex": 0,
+          "firstIndex": 0,
+          "secondIndex": 0,
+          "shadowFollowerManager": {
+            "followers": [
+              {
+                "followerId": "shadow",
+                "boneName": "root"
+              }
+            ],
+            "following": null
+          }
+        },
+        {
+          "id": "zMpW",
+          "name": "Fisherman",
+          "type": "SPINE",
+          "dimensions": {
+            "width": 853.3333333333333,
+            "height": 480
+          },
+          "atlasUrl": "https://assets.autodraft.in/canvas-animations/characters/gamma/9_10_2025/Fisherman/Fisherman.atlas",
+          "jsonUrl": "https://assets.autodraft.in/canvas-animations/characters/gamma/9_10_2025/Fisherman/Fisherman.json",
+          "pngUrl": "https://assets.autodraft.in/canvas-animations/characters/gamma/9_10_2025/Fisherman/Fisherman.webp",
+          "timeline": {
+            "animations": [
+              {
+                "id": "YgvF",
+                "name": "Idle",
+                "delay": 0,
+                "duration": 5.84,
+                "secondary": null,
+                "tertiary": null,
+                "quaternary": null,
+                "quaternary1": null,
+                "quaternary2": null,
+                "quaternary3": null,
+                "quinary": "Eyeblink",
+                "lerpEnabled": false,
+                "nodes": [
+                  {
+                    "animationName": "Idle",
+                    "position": {
+                      "x": 248.48556342789766,
+                      "y": 430.21827132111287
+                    },
+                    "scale": 1.6074243809329212,
+                    "type": "START",
+                    "flipX": true,
+                    "flipY": false,
+                    "rotation": 0,
+                    "locked": false,
+                    "id": "jyvf"
+                  },
+                  {
+                    "animationName": "Idle",
+                    "position": {
+                      "x": 248.48556342789766,
+                      "y": 430.21827132111287
+                    },
+                    "scale": 1.6074243809329212,
+                    "type": "END",
+                    "flipX": true,
+                    "flipY": false,
+                    "rotation": 0,
+                    "locked": false,
+                    "id": "OWo8"
+                  }
+                ],
+                "speed": 1,
+                "offset": 0,
+                "isDeleted": false,
+                "accessories": [],
+                "shadowEnabled": false,
+                "shadowOpacity": 1,
+                "shadowOffset": {
+                  "x": 0,
+                  "y": 0,
+                  "rotation": 0,
+                  "scale": 1
+                },
+                "opacity": 1,
+                "premium": false,
+                "lipSyncEnabled": false,
+                "eyeblinkEnabled": true,
+                "boneFollowerManager": {
+                  "followers": [],
+                  "following": null
+                },
+                "actions": {
+                  "start": null,
+                  "end": null
+                }
+              },
+              {
+                "id": "xMN5",
+                "name": "Idle",
+                "delay": 8.83,
+                "duration": 5.84,
+                "secondary": null,
+                "tertiary": null,
+                "quaternary": null,
+                "quaternary1": null,
+                "quaternary2": null,
+                "quaternary3": null,
+                "quinary": "Eyeblink",
+                "lerpEnabled": false,
+                "nodes": [
+                  {
+                    "animationName": "Idle",
+                    "position": {
+                      "x": 248.48556342789766,
+                      "y": 430.21827132111287
+                    },
+                    "scale": 1.6074243809329212,
+                    "type": "START",
+                    "flipX": true,
+                    "flipY": false,
+                    "rotation": 0,
+                    "locked": false,
+                    "id": "jyvf"
+                  },
+                  {
+                    "animationName": "Idle",
+                    "position": {
+                      "x": 248.48556342789766,
+                      "y": 430.21827132111287
+                    },
+                    "scale": 1.6074243809329212,
+                    "type": "END",
+                    "flipX": true,
+                    "flipY": false,
+                    "rotation": 0,
+                    "locked": false,
+                    "id": "OWo8"
+                  }
+                ],
+                "speed": 1,
+                "offset": 0,
+                "isDeleted": false,
+                "accessories": [],
+                "shadowEnabled": false,
+                "shadowOpacity": 1,
+                "shadowOffset": {
+                  "x": 0,
+                  "y": 0,
+                  "rotation": 0,
+                  "scale": 1
+                },
+                "opacity": 1,
+                "premium": false,
+                "lipSyncEnabled": false,
+                "eyeblinkEnabled": true,
+                "boneFollowerManager": {
+                  "followers": [],
+                  "following": null
+                },
+                "actions": {
+                  "start": null,
+                  "end": null
+                }
+              }
+            ]
+          },
+          "ikUrl": "https://assets.autodraft.in/canvas-animations/characters/gamma/9_10_2025/Fisherman/Fisherman_ik.json",
+          "charData": {
+            "name": "Fisherman",
+            "id": "690193",
+            "thumbnail": "https://assets.autodraft.in/canvas-animations/characters/gamma/9_10_2025/Fisherman/thumbnail/Fisherman.webp",
+            "jsonUrl": "https://assets.autodraft.in/canvas-animations/characters/gamma/9_10_2025/Fisherman/Fisherman.json",
+            "atlasUrl": "https://assets.autodraft.in/canvas-animations/characters/gamma/9_10_2025/Fisherman/Fisherman.atlas",
+            "pngUrl": "https://assets.autodraft.in/canvas-animations/characters/gamma/9_10_2025/Fisherman/Fisherman.webp"
+          },
+          "locked": false,
+          "characterStructure": {
+            "characterId": 690193,
+            "structureId": 530092,
+            "pose": "front-side"
+          },
+          "visible": true,
+          "isDeleted": false,
+          "trackIndex": 0,
+          "firstIndex": 0,
+          "secondIndex": 0,
+          "shadowFollowerManager": {
+            "followers": [
+              {
+                "followerId": "shadow",
+                "boneName": "root"
+              }
+            ],
+            "following": null
+          }
+        },
+        {
+          "id": "1pGs",
+          "name": "Village_Man_11",
+          "type": "SPINE",
+          "dimensions": {
+            "width": 853.3333333333333,
+            "height": 480
+          },
+          "atlasUrl": "https://assets.autodraft.in/canvas-animations/characters/gamma/10_7_2025/Village_Man_11/Village_Man_11.atlas",
+          "jsonUrl": "https://assets.autodraft.in/canvas-animations/characters/gamma/10_7_2025/Village_Man_11/Village_Man_11.json",
+          "pngUrl": "https://assets.autodraft.in/canvas-animations/characters/gamma/10_7_2025/Village_Man_11/Village_Man_11.webp",
+          "timeline": {
+            "animations": [
+              {
+                "id": "D5zG",
+                "name": "Talking_3",
+                "delay": 5.89,
+                "duration": 2.91,
+                "secondary": null,
+                "tertiary": null,
+                "quaternary": null,
+                "quaternary1": null,
+                "quaternary2": null,
+                "quaternary3": null,
+                "quinary": "Eyeblink",
+                "lerpEnabled": false,
+                "nodes": [
+                  {
+                    "animationName": "Idle",
+                    "position": {
+                      "x": 441.0437535888684,
+                      "y": 461.856141341603
+                    },
+                    "scale": 1.8329138790917998,
+                    "type": "START",
+                    "flipX": false,
+                    "flipY": false,
+                    "rotation": 0,
+                    "locked": false,
+                    "id": "SEb_"
+                  },
+                  {
+                    "animationName": "Idle",
+                    "position": {
+                      "x": 441.0437535888684,
+                      "y": 461.856141341603
+                    },
+                    "scale": 1.8329138790917998,
+                    "type": "END",
+                    "flipX": false,
+                    "flipY": false,
+                    "rotation": 0,
+                    "locked": false,
+                    "id": "0NoU"
+                  }
+                ],
+                "speed": 1,
+                "offset": 0.84,
+                "isDeleted": false,
+                "accessories": [],
+                "shadowEnabled": false,
+                "shadowOpacity": 1,
+                "shadowOffset": {
+                  "x": 0,
+                  "y": 0,
+                  "rotation": 0,
+                  "scale": 1
+                },
+                "opacity": 1,
+                "premium": false,
+                "lipSyncEnabled": false,
+                "eyeblinkEnabled": true,
+                "boneFollowerManager": {
+                  "followers": [],
+                  "following": null
+                },
+                "actions": {
+                  "start": null,
+                  "end": null
+                }
+              }
+            ]
+          },
+          "ikUrl": "https://assets.autodraft.in/canvas-animations/characters/gamma/10_7_2025/Village_Man_11/Village_Man_11_new_ik.json",
+          "charData": {
+            "name": "Village_Man_11",
+            "id": "700422",
+            "thumbnail": "https://assets.autodraft.in/canvas-animations/characters/gamma/10_7_2025/Village_Man_11/thumbnail/Village_Man_11.webp",
+            "jsonUrl": "https://assets.autodraft.in/canvas-animations/characters/gamma/10_7_2025/Village_Man_11/Village_Man_11.json",
+            "atlasUrl": "https://assets.autodraft.in/canvas-animations/characters/gamma/10_7_2025/Village_Man_11/Village_Man_11.atlas",
+            "pngUrl": "https://assets.autodraft.in/canvas-animations/characters/gamma/10_7_2025/Village_Man_11/Village_Man_11.webp"
+          },
+          "locked": false,
+          "characterStructure": {
+            "characterId": 700422,
+            "structureId": 530092,
+            "pose": "front-side"
+          },
+          "visible": true,
+          "isDeleted": false,
+          "trackIndex": 0,
+          "firstIndex": 0,
+          "secondIndex": 0,
+          "shadowFollowerManager": {
+            "followers": [
+              {
+                "followerId": "shadow",
+                "boneName": "root"
+              }
+            ],
+            "following": null
+          }
+        },
+        {
+          "id": "YWHM",
+          "name": "Village_Women_7",
+          "type": "SPINE",
+          "dimensions": {
+            "width": 853.3333333333333,
+            "height": 480
+          },
+          "atlasUrl": "https://assets.autodraft.in/canvas-animations/characters/gamma/15_7_2025/Village_Women_7/Village_Women_7.atlas",
+          "jsonUrl": "https://assets.autodraft.in/canvas-animations/characters/gamma/15_7_2025/Village_Women_7/Village_Women_7.json",
+          "pngUrl": "https://assets.autodraft.in/canvas-animations/characters/gamma/15_7_2025/Village_Women_7/Village_Women_7.webp",
+          "timeline": {
+            "animations": [
+              {
+                "id": "DCEO",
+                "name": "Idle",
+                "delay": 5.89,
+                "duration": 2.91,
+                "secondary": "Fed_Up_Expression",
+                "tertiary": "Lipsing_Loop_No_Movement",
+                "quaternary": null,
+                "quaternary1": null,
+                "quaternary2": null,
+                "quaternary3": null,
+                "quinary": "Eyeblink",
+                "lerpEnabled": false,
+                "nodes": [
+                  {
+                    "animationName": "Idle",
+                    "position": {
+                      "x": 343.77252138923063,
+                      "y": 445.77222408949694
+                    },
+                    "scale": 1.6828149402120676,
+                    "type": "START",
+                    "flipX": false,
+                    "flipY": false,
+                    "rotation": 0,
+                    "locked": false,
+                    "id": "AOt6"
+                  },
+                  {
+                    "animationName": "Idle",
+                    "position": {
+                      "x": 343.77252138923063,
+                      "y": 445.77222408949694
+                    },
+                    "scale": 1.6828149402120676,
+                    "type": "END",
+                    "flipX": false,
+                    "flipY": false,
+                    "rotation": 0,
+                    "locked": false,
+                    "id": "yfuy"
+                  }
+                ],
+                "speed": 1,
+                "offset": 0.84,
+                "isDeleted": false,
+                "accessories": [],
+                "shadowEnabled": false,
+                "shadowOpacity": 1,
+                "shadowOffset": {
+                  "x": 0,
+                  "y": 0,
+                  "rotation": 0,
+                  "scale": 1
+                },
+                "opacity": 1,
+                "premium": false,
+                "lipSyncEnabled": false,
+                "eyeblinkEnabled": true,
+                "boneFollowerManager": {
+                  "followers": [],
+                  "following": null
+                },
+                "actions": {
+                  "start": null,
+                  "end": null
+                }
+              }
+            ]
+          },
+          "ikUrl": "https://assets.autodraft.in/canvas-animations/characters/gamma/15_7_2025/Village_Women_7/Village_Women_7_new_ik.json",
+          "charData": {
+            "name": "Village_Women_7",
+            "id": "613110",
+            "thumbnail": "https://assets.autodraft.in/canvas-animations/characters/gamma/1_9_2025/Village_Women_7/thumbnail/Village_Women_7.webp",
+            "jsonUrl": "https://assets.autodraft.in/canvas-animations/characters/gamma/15_7_2025/Village_Women_7/Village_Women_7.json",
+            "atlasUrl": "https://assets.autodraft.in/canvas-animations/characters/gamma/15_7_2025/Village_Women_7/Village_Women_7.atlas",
+            "pngUrl": "https://assets.autodraft.in/canvas-animations/characters/gamma/15_7_2025/Village_Women_7/Village_Women_7.webp"
+          },
+          "locked": false,
+          "characterStructure": {
+            "characterId": 613110,
+            "structureId": 530092,
+            "pose": "front-side"
+          },
+          "visible": true,
+          "isDeleted": false,
+          "trackIndex": 0,
+          "firstIndex": 0,
+          "secondIndex": 0,
+          "shadowFollowerManager": {
+            "followers": [
+              {
+                "followerId": "shadow",
+                "boneName": "root"
+              }
+            ],
+            "following": null
+          }
+        }
+      ],
+      "bgLayers": [],
+      "audioLayers": [],
+      "cameraLayers": [
+        {
+          "type": "CAMERA",
+          "id": "uold",
+          "name": "Camera",
+          "cameras": [
+            {
+              "id": "2KNB",
+              "startTime": 0,
+              "duration": 5.84,
+              "nodeA": {
+                "x": 90.04861222622128,
+                "y": 23.96910054908892,
+                "scale": 4.751139652968601,
+                "visible": false,
+                "label": "A"
+              },
+              "nodeB": {
+                "x": 114.67723732745355,
+                "y": 41.58959875074771,
+                "scale": 4.505363060724919,
+                "visible": false,
+                "label": "B"
+              },
+              "isDeleted": false,
+              "nodeBEnabled": true
+            },
+            {
+              "id": "7bmg",
+              "startTime": 5.89,
+              "duration": 2.92,
+              "nodeA": {
+                "x": 143.91738803690828,
+                "y": 53.414641279938905,
+                "scale": 3.232817724408437,
+                "visible": false,
+                "label": "A"
+              },
+              "nodeB": {
+                "x": 0,
+                "y": 0,
+                "scale": 1.5,
+                "visible": false,
+                "label": "B"
+              },
+              "isDeleted": false,
+              "nodeBEnabled": false
+            },
+            {
+              "id": "U5iK",
+              "startTime": 8.83,
+              "duration": 5.84,
+              "nodeA": {
+                "x": 87.39476433899233,
+                "y": 66.95066091279273,
+                "scale": 2.896717463991766,
+                "visible": true,
+                "label": "A"
+              },
+              "nodeB": {
+                "x": 107.61607630851313,
+                "y": 77.90931933214631,
+                "scale": 2.6707638085133762,
+                "visible": true,
+                "label": "B"
+              },
+              "isDeleted": false,
+              "nodeBEnabled": true
+            }
+          ],
+          "visible": true,
+          "isDeleted": false,
+          "trackIndex": 0
+        }
+      ],
+      "vehicleLayers": [],
+      "transitionLayers": [],
+      "textLayers": [],
+      "bgTransitions": [],
+      "drawOrder": [
+        [
+          "gGBe",
+          "YWHM"
+        ],
+        [
+          "kAOU",
+          "1pGs"
+        ],
+        [
+          "TxY_"
+        ],
+        [
+          "zMpW"
+        ],
+        [
+          "uold"
+        ]
+      ],
+      "canvasAspectRatio": 1.7777777777777777,
+      "time": 14.64,
+      "duration": 99.96,
+      "maxDuration": 14.64
+    }
+  ],
+  "time": 0,
+  "duration": 99.96,
+  "version": "7.0",
+  "baseDimension": 480,
+  "counter": "OLMG",
+  "canvasAspectRatio": 1.7777777777777777,
+  "timestamp": 1777361280821,
+  "userId": null,
+  "projectId": null,
+  "currentSceneId": "CebE",
+  "sceneTransitions": [],
+  "watermarkSrc": null,
+  "watermarkCorner": "topLeft",
+  "watermarkText": ""
+}
