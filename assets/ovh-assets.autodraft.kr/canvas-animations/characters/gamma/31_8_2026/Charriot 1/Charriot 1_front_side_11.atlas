@@ -1,0 +1,181 @@
+
+Bullock.png
+size: 2992,1920
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Back
+  rotate: true
+  xy: 2, 588
+  size: 1327, 932
+  orig: 1327, 932
+  offset: 0, 0
+  index: -1
+Body
+  rotate: true
+  xy: 936, 588
+  size: 1327, 932
+  orig: 1327, 932
+  offset: 0, 0
+  index: -1
+Effect
+  rotate: true
+  xy: 96, 2
+  size: 104, 28
+  orig: 104, 28
+  offset: 0, 0
+  index: -1
+Grip1
+  rotate: false
+  xy: 2180, 1255
+  size: 175, 300
+  orig: 175, 300
+  offset: 0, 0
+  index: -1
+Grip2
+  rotate: false
+  xy: 2180, 953
+  size: 175, 300
+  orig: 175, 300
+  offset: 0, 0
+  index: -1
+L_Tyre_Part
+  rotate: true
+  xy: 1870, 1557
+  size: 358, 479
+  orig: 358, 479
+  offset: 0, 0
+  index: -1
+R_Tyre_Part
+  rotate: false
+  xy: 2, 2
+  size: 92, 104
+  orig: 92, 104
+  offset: 0, 0
+  index: -1
+S1_1
+  rotate: true
+  xy: 1870, 1254
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_2
+  rotate: true
+  xy: 1870, 951
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_3
+  rotate: false
+  xy: 2180, 643
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_4
+  rotate: true
+  xy: 1870, 648
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_5
+  rotate: true
+  xy: 2372, 340
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_6
+  rotate: false
+  xy: 2483, 732
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_7
+  rotate: false
+  xy: 2372, 30
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_8
+  rotate: true
+  xy: 2675, 37
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_9
+  rotate: true
+  xy: 2682, 429
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S2_1
+  rotate: false
+  xy: 962, 295
+  size: 703, 291
+  orig: 703, 291
+  offset: 0, 0
+  index: -1
+S2_2
+  rotate: false
+  xy: 962, 2
+  size: 703, 291
+  orig: 703, 291
+  offset: 0, 0
+  index: -1
+S2_3
+  rotate: false
+  xy: 1667, 295
+  size: 703, 291
+  orig: 703, 291
+  offset: 0, 0
+  index: -1
+S2_4
+  rotate: false
+  xy: 1667, 2
+  size: 703, 291
+  orig: 703, 291
+  offset: 0, 0
+  index: -1
+S2_5
+  rotate: true
+  xy: 2372, 1212
+  size: 703, 291
+  orig: 703, 291
+  offset: 0, 0
+  index: -1
+S2_6
+  rotate: true
+  xy: 2665, 1212
+  size: 703, 291
+  orig: 703, 291
+  offset: 0, 0
+  index: -1
+Smoke (2)
+  rotate: true
+  xy: 2357, 1042
+  size: 168, 165
+  orig: 168, 165
+  offset: 0, 0
+  index: -1
+Tyre1
+  rotate: false
+  xy: 2, 108
+  size: 478, 478
+  orig: 478, 478
+  offset: 0, 0
+  index: -1
+Tyre3
+  rotate: false
+  xy: 482, 108
+  size: 478, 478
+  orig: 478, 478
+  offset: 0, 0
+  index: -1
