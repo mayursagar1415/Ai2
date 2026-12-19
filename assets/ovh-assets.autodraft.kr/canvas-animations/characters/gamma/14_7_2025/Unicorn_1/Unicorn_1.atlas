@@ -1,0 +1,90 @@
+
+Unicorn_1.png
+size: 2264,1440
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+B_Leg1
+  rotate: true
+  xy: 890, 347
+  size: 203, 769
+  orig: 203, 769
+  offset: 0, 0
+  index: -1
+B_Leg2
+  rotate: true
+  xy: 846, 139
+  size: 206, 747
+  orig: 206, 747
+  offset: 0, 0
+  index: -1
+Body
+  rotate: false
+  xy: 2, 402
+  size: 886, 1035
+  orig: 886, 1035
+  offset: 0, 0
+  index: -1
+EB
+  rotate: true
+  xy: 846, 356
+  size: 44, 34
+  orig: 44, 34
+  offset: 0, 0
+  index: -1
+F_Leg1
+  rotate: false
+  xy: 1851, 568
+  size: 219, 869
+  orig: 219, 869
+  offset: 0, 0
+  index: -1
+F_Leg2
+  rotate: false
+  xy: 2072, 627
+  size: 184, 810
+  orig: 184, 810
+  offset: 0, 0
+  index: -1
+Face
+  rotate: true
+  xy: 1661, 159
+  size: 407, 600
+  orig: 407, 600
+  offset: 0, 0
+  index: -1
+Mouth
+  rotate: false
+  xy: 1465, 557
+  size: 93, 83
+  orig: 93, 83
+  offset: 0, 0
+  index: -1
+Nose
+  rotate: true
+  xy: 846, 2
+  size: 135, 141
+  orig: 135, 141
+  offset: 0, 0
+  index: -1
+Tail
+  rotate: false
+  xy: 1465, 642
+  size: 384, 795
+  orig: 384, 795
+  offset: 0, 0
+  index: -1
+Wing
+  rotate: false
+  xy: 890, 552
+  size: 573, 885
+  orig: 573, 885
+  offset: 0, 0
+  index: -1
+Wing2
+  rotate: true
+  xy: 2, 43
+  size: 357, 842
+  orig: 357, 842
+  offset: 0, 0
+  index: -1

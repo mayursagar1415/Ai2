@@ -1,0 +1,76 @@
+
+Goat_2.png
+size: 2884,1852
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+B_Leg1
+  rotate: true
+  xy: 2, 2
+  size: 497, 1242
+  orig: 497, 1242
+  offset: 0, 0
+  index: -1
+B_Leg2
+  rotate: false
+  xy: 2051, 75
+  size: 496, 982
+  orig: 496, 982
+  offset: 0, 0
+  index: -1
+Body
+  rotate: false
+  xy: 2, 501
+  size: 1647, 1347
+  orig: 1647, 1347
+  offset: 0, 0
+  index: -1
+EB
+  rotate: false
+  xy: 1651, 562
+  size: 276, 52
+  orig: 276, 52
+  offset: 0, 0
+  index: -1
+F_Leg1
+  rotate: false
+  xy: 1651, 616
+  size: 398, 1232
+  orig: 398, 1232
+  offset: 0, 0
+  index: -1
+F_Leg2
+  rotate: false
+  xy: 2549, 12
+  size: 332, 1045
+  orig: 332, 1045
+  offset: 0, 0
+  index: -1
+Face
+  rotate: false
+  xy: 2051, 1059
+  size: 822, 789
+  orig: 822, 789
+  offset: 0, 0
+  index: -1
+Mouth
+  rotate: false
+  xy: 1517, 225
+  size: 145, 117
+  orig: 145, 117
+  offset: 0, 0
+  index: -1
+Nose
+  rotate: true
+  xy: 1517, 344
+  size: 155, 145
+  orig: 155, 145
+  offset: 0, 0
+  index: -1
+Tail
+  rotate: false
+  xy: 1246, 60
+  size: 269, 439
+  orig: 269, 439
+  offset: 0, 0
+  index: -1

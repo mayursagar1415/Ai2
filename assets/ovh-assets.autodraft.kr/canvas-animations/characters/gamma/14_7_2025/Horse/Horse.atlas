@@ -1,0 +1,76 @@
+
+Horse.png
+size: 2888,1700
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+B_Leg1
+  rotate: false
+  xy: 1352, 99
+  size: 338, 1286
+  orig: 338, 1286
+  offset: 0, 0
+  index: -1
+B_Leg2
+  rotate: false
+  xy: 1692, 2
+  size: 376, 1149
+  orig: 376, 1149
+  offset: 0, 0
+  index: -1
+Body
+  rotate: true
+  xy: 2, 12
+  size: 1684, 1348
+  orig: 1684, 1348
+  offset: 0, 0
+  index: -1
+EB
+  rotate: false
+  xy: 2749, 1532
+  size: 46, 40
+  orig: 46, 40
+  offset: 0, 0
+  index: -1
+F_Leg1
+  rotate: true
+  xy: 1692, 1153
+  size: 232, 1193
+  orig: 232, 1193
+  offset: 0, 0
+  index: -1
+F_Leg2
+  rotate: false
+  xy: 2070, 11
+  size: 325, 1140
+  orig: 325, 1140
+  offset: 0, 0
+  index: -1
+Face
+  rotate: false
+  xy: 2397, 458
+  size: 354, 693
+  orig: 354, 693
+  offset: 0, 0
+  index: -1
+Mouth
+  rotate: true
+  xy: 2749, 1574
+  size: 122, 133
+  orig: 122, 133
+  offset: 0, 0
+  index: -1
+Nose
+  rotate: false
+  xy: 2397, 304
+  size: 140, 152
+  orig: 140, 152
+  offset: 0, 0
+  index: -1
+Tail
+  rotate: true
+  xy: 1352, 1387
+  size: 309, 1395
+  orig: 309, 1395
+  offset: 0, 0
+  index: -1

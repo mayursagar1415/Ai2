@@ -1,0 +1,76 @@
+
+Rabbit.png
+size: 2972,660
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+B_Leg1
+  rotate: true
+  xy: 1835, 228
+  size: 427, 394
+  orig: 427, 394
+  offset: 0, 0
+  index: -1
+B_Leg2
+  rotate: true
+  xy: 2231, 228
+  size: 427, 394
+  orig: 427, 394
+  offset: 0, 0
+  index: -1
+Body
+  rotate: false
+  xy: 2, 28
+  size: 993, 627
+  orig: 993, 627
+  offset: 0, 0
+  index: -1
+EB
+  rotate: false
+  xy: 2346, 136
+  size: 238, 90
+  orig: 238, 90
+  offset: 0, 0
+  index: -1
+F_Leg1
+  rotate: false
+  xy: 2627, 293
+  size: 340, 362
+  orig: 340, 362
+  offset: 0, 0
+  index: -1
+F_Leg2
+  rotate: true
+  xy: 2627, 12
+  size: 279, 328
+  orig: 279, 328
+  offset: 0, 0
+  index: -1
+Face
+  rotate: true
+  xy: 997, 44
+  size: 611, 836
+  orig: 611, 836
+  offset: 0, 0
+  index: -1
+Mouth
+  rotate: false
+  xy: 2346, 42
+  size: 138, 92
+  orig: 138, 92
+  offset: 0, 0
+  index: -1
+Nose
+  rotate: true
+  xy: 2197, 45
+  size: 181, 147
+  orig: 181, 147
+  offset: 0, 0
+  index: -1
+Tail
+  rotate: true
+  xy: 1835, 2
+  size: 224, 360
+  orig: 224, 360
+  offset: 0, 0
+  index: -1

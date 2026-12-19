@@ -1,0 +1,76 @@
+
+Donkey_2.png
+size: 2932,2052
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+B_Leg1
+  rotate: true
+  xy: 2, 343
+  size: 430, 1518
+  orig: 430, 1518
+  offset: 0, 0
+  index: -1
+B_Leg2
+  rotate: false
+  xy: 2148, 805
+  size: 408, 1242
+  orig: 408, 1242
+  offset: 0, 0
+  index: -1
+Body
+  rotate: false
+  xy: 2, 775
+  size: 1755, 1272
+  orig: 1755, 1272
+  offset: 0, 0
+  index: -1
+EB
+  rotate: false
+  xy: 1522, 718
+  size: 76, 55
+  orig: 76, 55
+  offset: 0, 0
+  index: -1
+F_Leg1
+  rotate: true
+  xy: 2, 2
+  size: 339, 1495
+  orig: 339, 1495
+  offset: 0, 0
+  index: -1
+F_Leg2
+  rotate: false
+  xy: 1759, 705
+  size: 387, 1342
+  orig: 387, 1342
+  offset: 0, 0
+  index: -1
+Face
+  rotate: true
+  xy: 1522, 182
+  size: 521, 1068
+  orig: 521, 1068
+  offset: 0, 0
+  index: -1
+Mouth
+  rotate: false
+  xy: 2592, 319
+  size: 221, 194
+  orig: 221, 194
+  offset: 0, 0
+  index: -1
+Nose
+  rotate: false
+  xy: 2592, 515
+  size: 275, 251
+  orig: 275, 251
+  offset: 0, 0
+  index: -1
+Tail
+  rotate: false
+  xy: 2558, 768
+  size: 369, 1279
+  orig: 369, 1279
+  offset: 0, 0
+  index: -1

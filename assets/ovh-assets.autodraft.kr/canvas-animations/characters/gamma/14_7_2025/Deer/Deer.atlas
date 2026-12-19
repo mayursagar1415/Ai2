@@ -1,0 +1,76 @@
+
+Deer.png
+size: 2704,1332
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+B_Leg1
+  rotate: false
+  xy: 887, 283
+  size: 317, 1044
+  orig: 317, 1044
+  offset: 0, 0
+  index: -1
+B_Leg2
+  rotate: false
+  xy: 1206, 292
+  size: 494, 1035
+  orig: 494, 1035
+  offset: 0, 0
+  index: -1
+Body
+  rotate: true
+  xy: 2, 51
+  size: 1276, 883
+  orig: 1276, 883
+  offset: 0, 0
+  index: -1
+EB
+  rotate: false
+  xy: 2, 5
+  size: 182, 44
+  orig: 182, 44
+  offset: 0, 0
+  index: -1
+F_Leg1
+  rotate: true
+  xy: 1702, 916
+  size: 411, 964
+  orig: 411, 964
+  offset: 0, 0
+  index: -1
+F_Leg2
+  rotate: true
+  xy: 1028, 11
+  size: 270, 772
+  orig: 270, 772
+  offset: 0, 0
+  index: -1
+Face
+  rotate: false
+  xy: 1802, 8
+  size: 777, 906
+  orig: 777, 906
+  offset: 0, 0
+  index: -1
+Mouth
+  rotate: true
+  xy: 1702, 779
+  size: 135, 78
+  orig: 135, 78
+  offset: 0, 0
+  index: -1
+Nose
+  rotate: false
+  xy: 2581, 794
+  size: 120, 120
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+Tail
+  rotate: false
+  xy: 887, 2
+  size: 139, 279
+  orig: 139, 279
+  offset: 0, 0
+  index: -1

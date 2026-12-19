@@ -1,0 +1,76 @@
+
+Cow_2.png
+size: 2972,1660
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+B_Leg1
+  rotate: false
+  xy: 392, 542
+  size: 535, 1113
+  orig: 535, 1113
+  offset: 0, 0
+  index: -1
+B_Leg2
+  rotate: true
+  xy: 1975, 318
+  size: 363, 966
+  orig: 363, 966
+  offset: 0, 0
+  index: -1
+Body
+  rotate: false
+  xy: 929, 683
+  size: 1942, 972
+  orig: 1942, 972
+  offset: 0, 0
+  index: -1
+EB
+  rotate: true
+  xy: 2, 40
+  size: 56, 51
+  orig: 56, 51
+  offset: 0, 0
+  index: -1
+F_Leg1
+  rotate: false
+  xy: 2, 512
+  size: 388, 1143
+  orig: 388, 1143
+  offset: 0, 0
+  index: -1
+F_Leg2
+  rotate: true
+  xy: 2, 98
+  size: 412, 871
+  orig: 412, 871
+  offset: 0, 0
+  index: -1
+Face
+  rotate: true
+  xy: 929, 105
+  size: 576, 1044
+  orig: 576, 1044
+  offset: 0, 0
+  index: -1
+Mouth
+  rotate: false
+  xy: 2770, 2
+  size: 186, 137
+  orig: 186, 137
+  offset: 0, 0
+  index: -1
+Nose
+  rotate: false
+  xy: 2770, 141
+  size: 200, 175
+  orig: 200, 175
+  offset: 0, 0
+  index: -1
+Tail
+  rotate: true
+  xy: 1975, 103
+  size: 213, 793
+  orig: 213, 793
+  offset: 0, 0
+  index: -1

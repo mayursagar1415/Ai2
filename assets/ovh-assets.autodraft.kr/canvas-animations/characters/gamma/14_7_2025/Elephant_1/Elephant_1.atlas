@@ -1,0 +1,62 @@
+
+Elephant.png
+size: 2904,2388
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+B_Leg1
+  rotate: true
+  xy: 1514, 428
+  size: 444, 977
+  orig: 444, 977
+  offset: 0, 0
+  index: -1
+B_Leg2
+  rotate: false
+  xy: 2493, 2
+  size: 390, 870
+  orig: 390, 870
+  offset: 0, 0
+  index: -1
+Body
+  rotate: true
+  xy: 1514, 874
+  size: 1511, 1230
+  orig: 1511, 1230
+  offset: 0, 0
+  index: -1
+EB
+  rotate: false
+  xy: 1103, 4
+  size: 396, 56
+  orig: 396, 56
+  offset: 0, 0
+  index: -1
+F_Leg1
+  rotate: true
+  xy: 2, 16
+  size: 391, 1099
+  orig: 391, 1099
+  offset: 0, 0
+  index: -1
+F_Leg2
+  rotate: true
+  xy: 1103, 62
+  size: 345, 1004
+  orig: 345, 1004
+  offset: 0, 0
+  index: -1
+Face
+  rotate: false
+  xy: 2, 409
+  size: 1510, 1976
+  orig: 1510, 1976
+  offset: 0, 0
+  index: -1
+Tail
+  rotate: false
+  xy: 2746, 1563
+  size: 155, 822
+  orig: 155, 822
+  offset: 0, 0
+  index: -1

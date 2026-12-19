@@ -1,0 +1,76 @@
+
+Wolf_2.png
+size: 2968,1284
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+B_Leg1
+  rotate: false
+  xy: 950, 341
+  size: 301, 940
+  orig: 301, 940
+  offset: 0, 0
+  index: -1
+B_Leg2
+  rotate: true
+  xy: 950, 2
+  size: 337, 751
+  orig: 337, 751
+  offset: 0, 0
+  index: -1
+Body
+  rotate: true
+  xy: 2, 10
+  size: 1271, 946
+  orig: 1271, 946
+  offset: 0, 0
+  index: -1
+EB
+  rotate: false
+  xy: 1656, 366
+  size: 258, 71
+  orig: 258, 71
+  offset: 0, 0
+  index: -1
+F_Leg1
+  rotate: false
+  xy: 1253, 356
+  size: 401, 925
+  orig: 401, 925
+  offset: 0, 0
+  index: -1
+F_Leg2
+  rotate: false
+  xy: 1656, 439
+  size: 543, 842
+  orig: 543, 842
+  offset: 0, 0
+  index: -1
+Face
+  rotate: false
+  xy: 2201, 493
+  size: 763, 788
+  orig: 763, 788
+  offset: 0, 0
+  index: -1
+Mouth
+  rotate: false
+  xy: 2701, 275
+  size: 222, 216
+  orig: 222, 216
+  offset: 0, 0
+  index: -1
+Nose
+  rotate: true
+  xy: 1703, 110
+  size: 254, 201
+  orig: 254, 201
+  offset: 0, 0
+  index: -1
+Tail
+  rotate: true
+  xy: 1916, 64
+  size: 373, 783
+  orig: 373, 783
+  offset: 0, 0
+  index: -1
