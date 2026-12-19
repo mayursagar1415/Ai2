@@ -1,0 +1,90 @@
+
+Bird_10.png
+size: 2168,592
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+B_Leg1
+  rotate: true
+  xy: 2044, 60
+  size: 106, 90
+  orig: 106, 90
+  offset: 0, 0
+  index: -1
+B_Leg2
+  rotate: true
+  xy: 2085, 209
+  size: 139, 80
+  orig: 139, 80
+  offset: 0, 0
+  index: -1
+Back_Hair
+  rotate: false
+  xy: 1978, 168
+  size: 105, 180
+  orig: 105, 180
+  offset: 0, 0
+  index: -1
+Body
+  rotate: true
+  xy: 2, 2
+  size: 588, 1234
+  orig: 588, 1234
+  offset: 0, 0
+  index: -1
+EB
+  rotate: false
+  xy: 1238, 21
+  size: 260, 152
+  orig: 260, 152
+  offset: 0, 0
+  index: -1
+Hair
+  rotate: false
+  xy: 1922, 46
+  size: 120, 120
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+L_Props
+  rotate: false
+  xy: 1500, 23
+  size: 150, 150
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
+Mouth
+  rotate: false
+  xy: 1804, 32
+  size: 116, 141
+  orig: 116, 141
+  offset: 0, 0
+  index: -1
+Nose
+  rotate: false
+  xy: 1978, 350
+  size: 149, 240
+  orig: 149, 240
+  offset: 0, 0
+  index: -1
+R_Props
+  rotate: false
+  xy: 1652, 23
+  size: 150, 150
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
+Wing
+  rotate: false
+  xy: 1238, 175
+  size: 368, 415
+  orig: 368, 415
+  offset: 0, 0
+  index: -1
+Wing2
+  rotate: false
+  xy: 1608, 175
+  size: 368, 415
+  orig: 368, 415
+  offset: 0, 0
+  index: -1
