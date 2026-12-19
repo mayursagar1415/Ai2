@@ -1,0 +1,132 @@
+
+Rickshaw_New_Front.png
+size: 2244,2192
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+B_Tyre_1
+  rotate: true
+  xy: 1818, 45
+  size: 123, 210
+  orig: 123, 210
+  offset: 0, 0
+  index: -1
+B_Tyre_2
+  rotate: false
+  xy: 2116, 246
+  size: 123, 210
+  orig: 123, 210
+  offset: 0, 0
+  index: -1
+Back
+  rotate: false
+  xy: 2, 41
+  size: 1077, 538
+  orig: 1077, 538
+  offset: 0, 0
+  index: -1
+Body
+  rotate: false
+  xy: 2, 581
+  size: 1384, 1607
+  orig: 1384, 1607
+  offset: 0, 0
+  index: -1
+F_Tyre_1
+  rotate: false
+  xy: 1081, 158
+  size: 150, 421
+  orig: 150, 421
+  offset: 0, 0
+  index: -1
+F_Tyre_2
+  rotate: false
+  xy: 1666, 45
+  size: 150, 421
+  orig: 150, 421
+  offset: 0, 0
+  index: -1
+S1_1
+  rotate: false
+  xy: 1388, 1757
+  size: 421, 431
+  orig: 421, 431
+  offset: 0, 0
+  index: -1
+S1_2
+  rotate: false
+  xy: 1388, 1324
+  size: 421, 431
+  orig: 421, 431
+  offset: 0, 0
+  index: -1
+S1_3
+  rotate: false
+  xy: 1811, 1757
+  size: 421, 431
+  orig: 421, 431
+  offset: 0, 0
+  index: -1
+S1_4
+  rotate: false
+  xy: 1388, 891
+  size: 421, 431
+  orig: 421, 431
+  offset: 0, 0
+  index: -1
+S1_5
+  rotate: false
+  xy: 1811, 1324
+  size: 421, 431
+  orig: 421, 431
+  offset: 0, 0
+  index: -1
+S1_6
+  rotate: false
+  xy: 1811, 891
+  size: 421, 431
+  orig: 421, 431
+  offset: 0, 0
+  index: -1
+S1_7
+  rotate: true
+  xy: 1388, 468
+  size: 421, 431
+  orig: 421, 431
+  offset: 0, 0
+  index: -1
+S1_8
+  rotate: false
+  xy: 1821, 458
+  size: 421, 431
+  orig: 421, 431
+  offset: 0, 0
+  index: -1
+S1_9
+  rotate: true
+  xy: 1233, 45
+  size: 421, 431
+  orig: 421, 431
+  offset: 0, 0
+  index: -1
+Shine
+  rotate: true
+  xy: 2, 2
+  size: 37, 615
+  orig: 37, 615
+  offset: 0, 0
+  index: -1
+Tyre_1
+  rotate: false
+  xy: 1818, 170
+  size: 147, 286
+  orig: 147, 286
+  offset: 0, 0
+  index: -1
+Tyre_2
+  rotate: false
+  xy: 1967, 170
+  size: 147, 286
+  orig: 147, 286
+  offset: 0, 0
+  index: -1

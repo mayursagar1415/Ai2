@@ -1,0 +1,132 @@
+
+Bus_New_Front.png
+size: 2344,1108
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+B_Tyre_1
+  rotate: false
+  xy: 1993, 30
+  size: 88, 150
+  orig: 88, 150
+  offset: 0, 0
+  index: -1
+B_Tyre_2
+  rotate: false
+  xy: 2083, 30
+  size: 88, 150
+  orig: 88, 150
+  offset: 0, 0
+  index: -1
+Back
+  rotate: true
+  xy: 996, 33
+  size: 1070, 422
+  orig: 1070, 422
+  offset: 0, 0
+  index: -1
+Body
+  rotate: true
+  xy: 2, 7
+  size: 1096, 992
+  orig: 1096, 992
+  offset: 0, 0
+  index: -1
+F_Tyre_1
+  rotate: true
+  xy: 2173, 92
+  size: 88, 150
+  orig: 88, 150
+  offset: 0, 0
+  index: -1
+F_Tyre_2
+  rotate: true
+  xy: 2173, 2
+  size: 88, 150
+  orig: 88, 150
+  offset: 0, 0
+  index: -1
+S1_1
+  rotate: true
+  xy: 1420, 802
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_2
+  rotate: true
+  xy: 1730, 802
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_3
+  rotate: false
+  xy: 2040, 795
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_4
+  rotate: true
+  xy: 1420, 499
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_5
+  rotate: true
+  xy: 1730, 499
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_6
+  rotate: false
+  xy: 2040, 485
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_7
+  rotate: false
+  xy: 1420, 189
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_8
+  rotate: true
+  xy: 1723, 196
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_9
+  rotate: true
+  xy: 2033, 182
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+Shine
+  rotate: true
+  xy: 996, 4
+  size: 27, 439
+  orig: 27, 439
+  offset: 0, 0
+  index: -1
+Tyre_1
+  rotate: true
+  xy: 1723, 45
+  size: 149, 268
+  orig: 149, 268
+  offset: 0, 0
+  index: -1
+Tyre_2
+  rotate: true
+  xy: 1420, 38
+  size: 149, 268
+  orig: 149, 268
+  offset: 0, 0
+  index: -1

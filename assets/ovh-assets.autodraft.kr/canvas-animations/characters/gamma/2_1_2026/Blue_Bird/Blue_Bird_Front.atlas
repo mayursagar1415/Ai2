@@ -1,0 +1,279 @@
+
+Bird_13_Front.png
+size: 2388,508
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+B_Leg1
+  rotate: true
+  xy: 1703, 379
+  size: 126, 277
+  orig: 126, 277
+  offset: 0, 0
+  index: -1
+B_Leg2
+  rotate: true
+  xy: 1982, 379
+  size: 126, 277
+  orig: 126, 277
+  offset: 0, 0
+  index: -1
+Body
+  rotate: false
+  xy: 527, 4
+  size: 343, 501
+  orig: 343, 501
+  offset: 0, 0
+  index: -1
+Face
+  rotate: false
+  xy: 2, 4
+  size: 523, 501
+  orig: 523, 501
+  offset: 0, 0
+  index: -1
+L_EB
+  rotate: false
+  xy: 1199, 133
+  size: 149, 144
+  orig: 149, 144
+  offset: 0, 0
+  index: -1
+L_EB1
+  rotate: false
+  xy: 1376, 205
+  size: 149, 144
+  orig: 149, 144
+  offset: 0, 0
+  index: -1
+L_EB2
+  rotate: false
+  xy: 1527, 205
+  size: 149, 144
+  orig: 149, 144
+  offset: 0, 0
+  index: -1
+L_EB3
+  rotate: false
+  xy: 1358, 59
+  size: 149, 144
+  orig: 149, 144
+  offset: 0, 0
+  index: -1
+L_EB_A
+  rotate: true
+  xy: 1509, 59
+  size: 144, 149
+  orig: 144, 149
+  offset: 0, 0
+  index: -1
+L_EB_S
+  rotate: false
+  xy: 2244, 222
+  size: 141, 145
+  orig: 141, 145
+  offset: 0, 0
+  index: -1
+L_EB_U
+  rotate: false
+  xy: 2244, 75
+  size: 141, 145
+  orig: 141, 145
+  offset: 0, 0
+  index: -1
+L_Eyeball
+  rotate: false
+  xy: 2156, 273
+  size: 86, 104
+  orig: 86, 104
+  offset: 0, 0
+  index: -1
+L_Eyebrow_A
+  rotate: false
+  xy: 2243, 12
+  size: 105, 61
+  orig: 105, 61
+  offset: 0, 0
+  index: -1
+L_Eyebrow_H
+  rotate: false
+  xy: 1358, 15
+  size: 82, 42
+  orig: 82, 42
+  offset: 0, 0
+  index: -1
+L_Eyebrow_N
+  rotate: false
+  xy: 1526, 36
+  size: 50, 21
+  orig: 50, 21
+  offset: 0, 0
+  index: -1
+L_Eyebrow_S
+  rotate: true
+  xy: 1918, 20
+  size: 60, 22
+  orig: 60, 22
+  offset: 0, 0
+  index: -1
+L_Eyebrow_U
+  rotate: true
+  xy: 2100, 172
+  size: 59, 27
+  orig: 59, 27
+  offset: 0, 0
+  index: -1
+L_Eyelesh
+  rotate: true
+  xy: 2261, 369
+  size: 136, 103
+  orig: 136, 103
+  offset: 0, 0
+  index: -1
+L_F_Wing
+  rotate: false
+  xy: 872, 279
+  size: 502, 226
+  orig: 502, 226
+  offset: 0, 0
+  index: -1
+L_Tears
+  rotate: true
+  xy: 1350, 210
+  size: 67, 21
+  orig: 67, 21
+  offset: 0, 0
+  index: -1
+Mouth
+  rotate: false
+  xy: 872, 2
+  size: 171, 119
+  orig: 171, 119
+  offset: 0, 0
+  index: -1
+Nose
+  rotate: false
+  xy: 1045, 28
+  size: 173, 93
+  orig: 173, 93
+  offset: 0, 0
+  index: -1
+R_EB
+  rotate: false
+  xy: 1703, 233
+  size: 149, 144
+  orig: 149, 144
+  offset: 0, 0
+  index: -1
+R_EB1
+  rotate: false
+  xy: 1854, 233
+  size: 149, 144
+  orig: 149, 144
+  offset: 0, 0
+  index: -1
+R_EB2
+  rotate: false
+  xy: 2005, 233
+  size: 149, 144
+  orig: 149, 144
+  offset: 0, 0
+  index: -1
+R_EB3
+  rotate: false
+  xy: 1660, 59
+  size: 149, 144
+  orig: 149, 144
+  offset: 0, 0
+  index: -1
+R_EB_A
+  rotate: false
+  xy: 1811, 82
+  size: 144, 149
+  orig: 144, 149
+  offset: 0, 0
+  index: -1
+R_EB_S
+  rotate: false
+  xy: 1957, 86
+  size: 141, 145
+  orig: 141, 145
+  offset: 0, 0
+  index: -1
+R_EB_U
+  rotate: false
+  xy: 2100, 20
+  size: 141, 145
+  orig: 141, 145
+  offset: 0, 0
+  index: -1
+R_Eyeball
+  rotate: false
+  xy: 2156, 167
+  size: 86, 104
+  orig: 86, 104
+  offset: 0, 0
+  index: -1
+R_Eyebrow_A
+  rotate: false
+  xy: 1811, 19
+  size: 105, 61
+  orig: 105, 61
+  offset: 0, 0
+  index: -1
+R_Eyebrow_H
+  rotate: false
+  xy: 1442, 15
+  size: 82, 42
+  orig: 82, 42
+  offset: 0, 0
+  index: -1
+R_Eyebrow_N
+  rotate: true
+  xy: 1678, 230
+  size: 50, 21
+  orig: 50, 21
+  offset: 0, 0
+  index: -1
+R_Eyebrow_S
+  rotate: false
+  xy: 1045, 4
+  size: 60, 22
+  orig: 60, 22
+  offset: 0, 0
+  index: -1
+R_Eyebrow_U
+  rotate: true
+  xy: 2350, 14
+  size: 59, 27
+  orig: 59, 27
+  offset: 0, 0
+  index: -1
+R_Eyelesh
+  rotate: false
+  xy: 1220, 28
+  size: 136, 103
+  orig: 136, 103
+  offset: 0, 0
+  index: -1
+R_Tears
+  rotate: true
+  xy: 1678, 282
+  size: 67, 21
+  orig: 67, 21
+  offset: 0, 0
+  index: -1
+Wing
+  rotate: true
+  xy: 872, 123
+  size: 154, 325
+  orig: 154, 325
+  offset: 0, 0
+  index: -1
+Wing2
+  rotate: true
+  xy: 1376, 351
+  size: 154, 325
+  orig: 154, 325
+  offset: 0, 0
+  index: -1
