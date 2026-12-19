@@ -1,0 +1,167 @@
+
+Fire_Truck.png
+size: 2752,2260
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: false
+  xy: 2468, 1963
+  size: 181, 292
+  orig: 181, 292
+  offset: 0, 0
+  index: -1
+2
+  rotate: false
+  xy: 1637, 35
+  size: 181, 292
+  orig: 181, 292
+  offset: 0, 0
+  index: -1
+Back
+  rotate: false
+  xy: 2, 1293
+  size: 1858, 962
+  orig: 1858, 962
+  offset: 0, 0
+  index: -1
+Body
+  rotate: false
+  xy: 2, 329
+  size: 1858, 962
+  orig: 1858, 962
+  offset: 0, 0
+  index: -1
+Effect
+  rotate: true
+  xy: 2651, 2151
+  size: 104, 28
+  orig: 104, 28
+  offset: 0, 0
+  index: -1
+S1_1
+  rotate: false
+  xy: 1862, 1947
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_2
+  rotate: false
+  xy: 1862, 1637
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_3
+  rotate: false
+  xy: 1862, 1327
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_4
+  rotate: false
+  xy: 1862, 1017
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_5
+  rotate: false
+  xy: 2155, 707
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_6
+  rotate: false
+  xy: 2165, 1947
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_7
+  rotate: true
+  xy: 2, 26
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_8
+  rotate: true
+  xy: 312, 26
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_9
+  rotate: true
+  xy: 622, 26
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S2_1
+  rotate: true
+  xy: 1862, 312
+  size: 703, 291
+  orig: 703, 291
+  offset: 0, 0
+  index: -1
+S2_2
+  rotate: true
+  xy: 2155, 2
+  size: 703, 291
+  orig: 703, 291
+  offset: 0, 0
+  index: -1
+S2_3
+  rotate: true
+  xy: 2448, 2
+  size: 703, 291
+  orig: 703, 291
+  offset: 0, 0
+  index: -1
+S2_4
+  rotate: true
+  xy: 2165, 1242
+  size: 703, 291
+  orig: 703, 291
+  offset: 0, 0
+  index: -1
+S2_5
+  rotate: true
+  xy: 2458, 1242
+  size: 703, 291
+  orig: 703, 291
+  offset: 0, 0
+  index: -1
+S2_6
+  rotate: false
+  xy: 932, 36
+  size: 703, 291
+  orig: 703, 291
+  offset: 0, 0
+  index: -1
+Shine
+  rotate: false
+  xy: 2625, 801
+  size: 27, 439
+  orig: 27, 439
+  offset: 0, 0
+  index: -1
+Smoke (2)
+  rotate: true
+  xy: 2458, 1072
+  size: 168, 165
+  orig: 168, 165
+  offset: 0, 0
+  index: -1
+Tyre1
+  rotate: false
+  xy: 1820, 64
+  size: 246, 246
+  orig: 246, 246
+  offset: 0, 0
+  index: -1
