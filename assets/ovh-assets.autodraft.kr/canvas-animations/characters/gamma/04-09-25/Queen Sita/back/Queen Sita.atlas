@@ -1,0 +1,251 @@
+
+Godess_Back.png
+size: 1780,1880
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ARM_L
+  rotate: true
+  xy: 1054, 1057
+  size: 184, 362
+  orig: 184, 362
+  offset: 0, 0
+  index: -1
+ARM_R
+  rotate: false
+  xy: 1453, 1193
+  size: 241, 362
+  orig: 241, 362
+  offset: 0, 0
+  index: -1
+Back_Hair
+  rotate: true
+  xy: 2, 1243
+  size: 634, 1449
+  orig: 634, 1449
+  offset: 0, 0
+  index: -1
+Beard
+  rotate: false
+  xy: 1059, 2
+  size: 160, 120
+  orig: 160, 120
+  offset: 0, 0
+  index: -1
+FOREARM_L
+  rotate: true
+  xy: 1054, 903
+  size: 152, 362
+  orig: 152, 362
+  offset: 0, 0
+  index: -1
+FOREARM_R
+  rotate: false
+  xy: 1418, 856
+  size: 184, 335
+  orig: 184, 335
+  offset: 0, 0
+  index: -1
+HEAD
+  rotate: true
+  xy: 1275, 212
+  size: 96, 184
+  orig: 96, 184
+  offset: 0, 0
+  index: -1
+Hair
+  rotate: false
+  xy: 1453, 1557
+  size: 320, 320
+  orig: 320, 320
+  offset: 0, 0
+  index: -1
+L_Palm
+  rotate: false
+  xy: 1604, 988
+  size: 87, 203
+  orig: 87, 203
+  offset: 0, 0
+  index: -1
+L_Plam
+  rotate: false
+  xy: 1665, 24
+  size: 113, 130
+  orig: 113, 130
+  offset: 0, 0
+  index: -1
+L_Props
+  rotate: false
+  xy: 657, 2
+  size: 400, 400
+  orig: 400, 400
+  offset: 0, 0
+  index: -1
+Palm_1
+  rotate: true
+  xy: 1696, 1355
+  size: 200, 78
+  orig: 200, 78
+  offset: 0, 0
+  index: -1
+Palm_10
+  rotate: false
+  xy: 1059, 310
+  size: 157, 142
+  orig: 157, 142
+  offset: 0, 0
+  index: -1
+Palm_10_2
+  rotate: false
+  xy: 1218, 310
+  size: 157, 142
+  orig: 157, 142
+  offset: 0, 0
+  index: -1
+Palm_11
+  rotate: false
+  xy: 1574, 411
+  size: 113, 211
+  orig: 113, 211
+  offset: 0, 0
+  index: -1
+Palm_12
+  rotate: true
+  xy: 1409, 12
+  size: 106, 150
+  orig: 106, 150
+  offset: 0, 0
+  index: -1
+Palm_13
+  rotate: true
+  xy: 1221, 44
+  size: 95, 186
+  orig: 95, 186
+  offset: 0, 0
+  index: -1
+Palm_14
+  rotate: false
+  xy: 1555, 173
+  size: 118, 128
+  orig: 118, 128
+  offset: 0, 0
+  index: -1
+Palm_2
+  rotate: false
+  xy: 1693, 974
+  size: 74, 187
+  orig: 74, 187
+  offset: 0, 0
+  index: -1
+Palm_2_P
+  rotate: false
+  xy: 1604, 799
+  size: 74, 187
+  orig: 74, 187
+  offset: 0, 0
+  index: -1
+Palm_3
+  rotate: false
+  xy: 1167, 141
+  size: 106, 167
+  orig: 106, 167
+  offset: 0, 0
+  index: -1
+Palm_4
+  rotate: false
+  xy: 1059, 124
+  size: 106, 184
+  orig: 106, 184
+  offset: 0, 0
+  index: -1
+Palm_5
+  rotate: true
+  xy: 1456, 656
+  size: 198, 135
+  orig: 198, 135
+  offset: 0, 0
+  index: -1
+Palm_6
+  rotate: false
+  xy: 1675, 156
+  size: 98, 145
+  orig: 98, 145
+  offset: 0, 0
+  index: -1
+Palm_7
+  rotate: false
+  xy: 1680, 778
+  size: 98, 194
+  orig: 98, 194
+  offset: 0, 0
+  index: -1
+Palm_8
+  rotate: true
+  xy: 1377, 310
+  size: 122, 179
+  orig: 122, 179
+  offset: 0, 0
+  index: -1
+Palm_9
+  rotate: true
+  xy: 1558, 303
+  size: 106, 194
+  orig: 106, 194
+  offset: 0, 0
+  index: -1
+Palm_Mobile
+  rotate: false
+  xy: 1593, 624
+  size: 177, 152
+  orig: 177, 152
+  offset: 0, 0
+  index: -1
+Palm_Point
+  rotate: false
+  xy: 1696, 1163
+  size: 78, 190
+  orig: 78, 190
+  offset: 0, 0
+  index: -1
+Palm_Think
+  rotate: false
+  xy: 1461, 120
+  size: 92, 188
+  orig: 92, 188
+  offset: 0, 0
+  index: -1
+R_Palm
+  rotate: false
+  xy: 1456, 434
+  size: 116, 220
+  orig: 116, 220
+  offset: 0, 0
+  index: -1
+R_Palm_Strong
+  rotate: false
+  xy: 1561, 34
+  size: 102, 137
+  orig: 102, 137
+  offset: 0, 0
+  index: -1
+R_Props
+  rotate: false
+  xy: 1054, 454
+  size: 400, 400
+  orig: 400, 400
+  offset: 0, 0
+  index: -1
+TORSO
+  rotate: false
+  xy: 657, 404
+  size: 395, 837
+  orig: 395, 837
+  offset: 0, 0
+  index: -1
+TORSO_2
+  rotate: false
+  xy: 2, 17
+  size: 653, 1224
+  orig: 653, 1224
+  offset: 0, 0
+  index: -1
