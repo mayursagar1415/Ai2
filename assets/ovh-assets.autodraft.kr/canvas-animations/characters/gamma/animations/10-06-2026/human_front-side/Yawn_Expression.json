@@ -1,0 +1,1 @@
+{"Yawn_Expression":{"bones":{"Mouth/X":{"translate":[{"c3":0.75,"curve":0.25},{"c3":0.75,"curve":0.25,"time":0.3667,"x":-4.21,"y":5.75},{"time":0.4667}]}},"slots":{"EB":{"attachment":[{"name":"EB","time":0.3333},{"name":null,"time":1.6333}]},"Mouth/X":{"attachment":[{"name":"Mouth/C","time":0.2333},{"name":"Mouth/X","time":1.6},{"name":"Mouth/X","time":1.9333}]}}}}

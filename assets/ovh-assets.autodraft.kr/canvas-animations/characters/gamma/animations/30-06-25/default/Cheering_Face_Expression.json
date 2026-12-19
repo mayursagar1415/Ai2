@@ -1,0 +1,1 @@
+{"Cheering_Face_Expression":{"bones":{"HEAD":{"rotate":[{"c3":0.75,"curve":0.25},{"angle":3.8,"curve":"stepped","time":0.1667},{"angle":3.8,"c3":0.75,"curve":0.25,"time":0.8333},{"time":1.5}]}},"slots":{"Mouth/X":{"attachment":[{"name":"Mouth/A","time":0.1667},{"name":"Mouth/X","time":1.5}]}}}}
