@@ -1,0 +1,167 @@
+
+Red_Family_Car.png
+size: 2668,1852
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: true
+  xy: 2196, 361
+  size: 161, 231
+  orig: 161, 231
+  offset: 0, 0
+  index: -1
+2
+  rotate: true
+  xy: 2429, 361
+  size: 161, 231
+  orig: 161, 231
+  offset: 0, 0
+  index: -1
+Back
+  rotate: false
+  xy: 2, 1087
+  size: 1586, 760
+  orig: 1586, 760
+  offset: 0, 0
+  index: -1
+Body
+  rotate: false
+  xy: 2, 325
+  size: 1586, 760
+  orig: 1586, 760
+  offset: 0, 0
+  index: -1
+Effect
+  rotate: false
+  xy: 2, 2
+  size: 104, 28
+  orig: 104, 28
+  offset: 0, 0
+  index: -1
+S1_1
+  rotate: false
+  xy: 1590, 660
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_2
+  rotate: false
+  xy: 1590, 350
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_3
+  rotate: false
+  xy: 1893, 660
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_4
+  rotate: false
+  xy: 1893, 350
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_5
+  rotate: false
+  xy: 1412, 15
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_6
+  rotate: false
+  xy: 1715, 40
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_7
+  rotate: false
+  xy: 2018, 40
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_8
+  rotate: false
+  xy: 2295, 834
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_9
+  rotate: false
+  xy: 2196, 524
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S2_1
+  rotate: false
+  xy: 1590, 1556
+  size: 703, 291
+  orig: 703, 291
+  offset: 0, 0
+  index: -1
+S2_2
+  rotate: false
+  xy: 2, 32
+  size: 703, 291
+  orig: 703, 291
+  offset: 0, 0
+  index: -1
+S2_3
+  rotate: false
+  xy: 1590, 1263
+  size: 703, 291
+  orig: 703, 291
+  offset: 0, 0
+  index: -1
+S2_4
+  rotate: false
+  xy: 707, 32
+  size: 703, 291
+  orig: 703, 291
+  offset: 0, 0
+  index: -1
+S2_5
+  rotate: false
+  xy: 1590, 970
+  size: 703, 291
+  orig: 703, 291
+  offset: 0, 0
+  index: -1
+S2_6
+  rotate: true
+  xy: 2295, 1144
+  size: 703, 291
+  orig: 703, 291
+  offset: 0, 0
+  index: -1
+Shine
+  rotate: false
+  xy: 2588, 1408
+  size: 27, 439
+  orig: 27, 439
+  offset: 0, 0
+  index: -1
+Smoke (2)
+  rotate: true
+  xy: 2499, 664
+  size: 168, 165
+  orig: 168, 165
+  offset: 0, 0
+  index: -1
+Tyre1
+  rotate: false
+  xy: 2321, 113
+  size: 246, 246
+  orig: 246, 246
+  offset: 0, 0
+  index: -1
