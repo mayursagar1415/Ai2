@@ -1,0 +1,1 @@
+{"Lookaround_Holding_Prop1_No_Movement":{"slots":{"R_Palm":{"attachment":[{"name":"Palm_1"}]},"R_Palm_Part":{"attachment":[{"name":"Palm_1_P"}]}},"bones":{"ARM_R":{"rotate":[{}]},"FOREARM_L":{"rotate":[{}]}},"drawOrder":[{"offsets":[{"slot":"L_Palm","offset":2},{"slot":"L_Props","offset":0}]}]}}

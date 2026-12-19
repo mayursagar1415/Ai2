@@ -1,0 +1,1 @@
+{"Leaning on wall using phone_Hand_Part":{"slots":{"L_Palm":{"attachment":[{"name":"Palm_3"}]}},"bones":{"ARM_L":{"rotate":[{"value":-18.55}],"translate":[{"x":-8.36,"y":-1.67}]},"FOREARM_R":{"rotate":[{"value":-100.12}],"translate":[{"x":-0.84,"y":-12.42}]},"L_Palm":{"rotate":[{"value":11.86}]},"ARM_R":{"rotate":[{"value":7.21}]},"FOREARM_L":{"rotate":[{"value":-27.35}]}}}}

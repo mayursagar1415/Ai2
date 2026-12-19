@@ -1,0 +1,1 @@
+{"Idle_Smiling_No_Movement":{"bones":{"Eyebrow_L_N":{"rotate":[{"angle":-3.99}]},"Eyebrow_R_N":{"rotate":[{"angle":1.86}]},"HEAD":{"rotate":[{"c3":0.75,"curve":0.25},{"angle":-0.92,"c3":0.75,"curve":0.25,"time":0.5},{"time":1}]}},"slots":{"Mouth/X":{"attachment":[{"name":"Mouth/A"}]}}}}

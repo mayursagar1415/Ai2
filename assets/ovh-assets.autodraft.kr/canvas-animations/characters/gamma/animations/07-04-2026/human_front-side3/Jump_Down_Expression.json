@@ -1,0 +1,1 @@
+{"Jump_Down_Expression":{"bones":{"HEAD":{"rotate":[{"angle":1.51,"c2":0.54,"c3":0.744,"curve":0.38},{"c3":0.75,"curve":0.25,"time":0.2333},{"angle":3.8,"c3":0.634,"c4":0.54,"curve":0.246,"time":0.4},{"curve":"stepped","time":0.7},{"curve":"stepped","time":1.0333},{"time":1.7}]}},"slots":{"Mouth/X":{"attachment":[{"name":"Mouth/A"},{"name":"Mouth/X","time":0.5333}]}}}}
