@@ -1,0 +1,300 @@
+
+Blue_Bird.png
+size: 2040,548
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+B_Leg1
+  rotate: true
+  xy: 719, 53
+  size: 177, 265
+  orig: 177, 265
+  offset: 0, 0
+  index: -1
+B_Leg2
+  rotate: false
+  xy: 1863, 294
+  size: 172, 252
+  orig: 172, 252
+  offset: 0, 0
+  index: -1
+Back_Hair
+  rotate: true
+  xy: 1290, 125
+  size: 105, 180
+  orig: 105, 180
+  offset: 0, 0
+  index: -1
+Body
+  rotate: false
+  xy: 2, 3
+  size: 715, 543
+  orig: 715, 543
+  offset: 0, 0
+  index: -1
+Face
+  rotate: true
+  xy: 1511, 246
+  size: 300, 350
+  orig: 300, 350
+  offset: 0, 0
+  index: -1
+Hair
+  rotate: false
+  xy: 1290, 3
+  size: 120, 120
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+L_EB
+  rotate: false
+  xy: 1412, 11
+  size: 111, 112
+  orig: 111, 112
+  offset: 0, 0
+  index: -1
+L_EB1
+  rotate: false
+  xy: 1530, 132
+  size: 111, 112
+  orig: 111, 112
+  offset: 0, 0
+  index: -1
+L_EB2
+  rotate: false
+  xy: 1643, 132
+  size: 111, 112
+  orig: 111, 112
+  offset: 0, 0
+  index: -1
+L_EB3
+  rotate: true
+  xy: 1827, 78
+  size: 111, 112
+  orig: 111, 112
+  offset: 0, 0
+  index: -1
+L_EB_A
+  rotate: false
+  xy: 1827, 13
+  size: 94, 63
+  orig: 94, 63
+  offset: 0, 0
+  index: -1
+L_EB_S
+  rotate: false
+  xy: 1075, 14
+  size: 106, 64
+  orig: 106, 64
+  offset: 0, 0
+  index: -1
+L_EB_U
+  rotate: true
+  xy: 1472, 129
+  size: 101, 56
+  orig: 101, 56
+  offset: 0, 0
+  index: -1
+L_Eyeball
+  rotate: true
+  xy: 1530, 63
+  size: 67, 78
+  orig: 67, 78
+  offset: 0, 0
+  index: -1
+L_Eyebrow_A
+  rotate: false
+  xy: 1610, 76
+  size: 69, 54
+  orig: 69, 54
+  offset: 0, 0
+  index: -1
+L_Eyebrow_H
+  rotate: false
+  xy: 1610, 49
+  size: 74, 25
+  orig: 74, 25
+  offset: 0, 0
+  index: -1
+L_Eyebrow_N
+  rotate: true
+  xy: 1720, 7
+  size: 74, 24
+  orig: 74, 24
+  offset: 0, 0
+  index: -1
+L_Eyebrow_S
+  rotate: false
+  xy: 860, 24
+  size: 83, 27
+  orig: 83, 27
+  offset: 0, 0
+  index: -1
+L_Eyebrow_U
+  rotate: false
+  xy: 795, 2
+  size: 63, 49
+  orig: 63, 49
+  offset: 0, 0
+  index: -1
+L_Eyelesh
+  rotate: true
+  xy: 1756, 50
+  size: 95, 69
+  orig: 95, 69
+  offset: 0, 0
+  index: -1
+L_Props
+  rotate: false
+  xy: 986, 80
+  size: 150, 150
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
+L_Tears
+  rotate: true
+  xy: 2003, 254
+  size: 38, 35
+  orig: 38, 35
+  offset: 0, 0
+  index: -1
+Mouth
+  rotate: true
+  xy: 986, 2
+  size: 76, 87
+  orig: 76, 87
+  offset: 0, 0
+  index: -1
+Nose
+  rotate: true
+  xy: 1863, 191
+  size: 101, 138
+  orig: 101, 138
+  offset: 0, 0
+  index: -1
+R_EB
+  rotate: true
+  xy: 1183, 9
+  size: 69, 97
+  orig: 69, 97
+  offset: 0, 0
+  index: -1
+R_EB1
+  rotate: false
+  xy: 1756, 147
+  size: 69, 97
+  orig: 69, 97
+  offset: 0, 0
+  index: -1
+R_EB2
+  rotate: true
+  xy: 1941, 120
+  size: 69, 97
+  orig: 69, 97
+  offset: 0, 0
+  index: -1
+R_EB3
+  rotate: true
+  xy: 1941, 49
+  size: 69, 97
+  orig: 69, 97
+  offset: 0, 0
+  index: -1
+R_EB_A
+  rotate: false
+  xy: 1595, 4
+  size: 63, 43
+  orig: 63, 43
+  offset: 0, 0
+  index: -1
+R_EB_S
+  rotate: true
+  xy: 1525, 2
+  size: 59, 68
+  orig: 59, 68
+  offset: 0, 0
+  index: -1
+R_EB_U
+  rotate: false
+  xy: 1681, 83
+  size: 62, 47
+  orig: 62, 47
+  offset: 0, 0
+  index: -1
+R_Eyeball
+  rotate: true
+  xy: 1923, 5
+  size: 42, 68
+  orig: 42, 68
+  offset: 0, 0
+  index: -1
+R_Eyebrow_A
+  rotate: true
+  xy: 2003, 205
+  size: 47, 23
+  orig: 47, 23
+  offset: 0, 0
+  index: -1
+R_Eyebrow_H
+  rotate: false
+  xy: 1993, 16
+  size: 32, 31
+  orig: 32, 31
+  offset: 0, 0
+  index: -1
+R_Eyebrow_N
+  rotate: false
+  xy: 945, 21
+  size: 32, 30
+  orig: 32, 30
+  offset: 0, 0
+  index: -1
+R_Eyebrow_S
+  rotate: true
+  xy: 1827, 197
+  size: 47, 30
+  orig: 47, 30
+  offset: 0, 0
+  index: -1
+R_Eyebrow_U
+  rotate: false
+  xy: 1686, 50
+  size: 32, 31
+  orig: 32, 31
+  offset: 0, 0
+  index: -1
+R_Eyelesh
+  rotate: false
+  xy: 719, 2
+  size: 74, 49
+  orig: 74, 49
+  offset: 0, 0
+  index: -1
+R_Props
+  rotate: false
+  xy: 1138, 80
+  size: 150, 150
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
+R_Tears
+  rotate: true
+  xy: 1660, 14
+  size: 33, 21
+  orig: 33, 21
+  offset: 0, 0
+  index: -1
+Wing
+  rotate: false
+  xy: 719, 232
+  size: 394, 314
+  orig: 394, 314
+  offset: 0, 0
+  index: -1
+Wing2
+  rotate: false
+  xy: 1115, 232
+  size: 394, 314
+  orig: 394, 314
+  offset: 0, 0
+  index: -1
