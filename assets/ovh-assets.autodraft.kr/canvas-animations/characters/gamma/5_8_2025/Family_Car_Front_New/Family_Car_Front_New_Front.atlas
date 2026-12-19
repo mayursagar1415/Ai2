@@ -1,0 +1,132 @@
+
+Red_Car_Front.png
+size: 2688,1432
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+B_Tyre_1
+  rotate: true
+  xy: 1378, 441
+  size: 123, 210
+  orig: 123, 210
+  offset: 0, 0
+  index: -1
+B_Tyre_2
+  rotate: true
+  xy: 1590, 441
+  size: 123, 210
+  orig: 123, 210
+  offset: 0, 0
+  index: -1
+Back
+  rotate: true
+  xy: 1067, 426
+  size: 1004, 309
+  orig: 1004, 309
+  offset: 0, 0
+  index: -1
+Body
+  rotate: true
+  xy: 2, 11
+  size: 1419, 1063
+  orig: 1419, 1063
+  offset: 0, 0
+  index: -1
+F_Tyre_1
+  rotate: true
+  xy: 1802, 441
+  size: 123, 210
+  orig: 123, 210
+  offset: 0, 0
+  index: -1
+F_Tyre_2
+  rotate: true
+  xy: 2014, 441
+  size: 123, 210
+  orig: 123, 210
+  offset: 0, 0
+  index: -1
+S1_1
+  rotate: true
+  xy: 1067, 3
+  size: 421, 431
+  orig: 421, 431
+  offset: 0, 0
+  index: -1
+S1_2
+  rotate: false
+  xy: 1378, 999
+  size: 421, 431
+  orig: 421, 431
+  offset: 0, 0
+  index: -1
+S1_3
+  rotate: false
+  xy: 1378, 566
+  size: 421, 431
+  orig: 421, 431
+  offset: 0, 0
+  index: -1
+S1_4
+  rotate: false
+  xy: 1500, 8
+  size: 421, 431
+  orig: 421, 431
+  offset: 0, 0
+  index: -1
+S1_5
+  rotate: false
+  xy: 1801, 999
+  size: 421, 431
+  orig: 421, 431
+  offset: 0, 0
+  index: -1
+S1_6
+  rotate: false
+  xy: 1801, 566
+  size: 421, 431
+  orig: 421, 431
+  offset: 0, 0
+  index: -1
+S1_7
+  rotate: false
+  xy: 1923, 8
+  size: 421, 431
+  orig: 421, 431
+  offset: 0, 0
+  index: -1
+S1_8
+  rotate: true
+  xy: 2224, 1009
+  size: 421, 431
+  orig: 421, 431
+  offset: 0, 0
+  index: -1
+S1_9
+  rotate: false
+  xy: 2224, 576
+  size: 421, 431
+  orig: 421, 431
+  offset: 0, 0
+  index: -1
+Shine
+  rotate: false
+  xy: 2647, 392
+  size: 37, 615
+  orig: 37, 615
+  offset: 0, 0
+  index: -1
+Tyre_1
+  rotate: true
+  xy: 2346, 197
+  size: 193, 337
+  orig: 193, 337
+  offset: 0, 0
+  index: -1
+Tyre_2
+  rotate: true
+  xy: 2346, 2
+  size: 193, 337
+  orig: 193, 337
+  offset: 0, 0
+  index: -1

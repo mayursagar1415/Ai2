@@ -1,0 +1,181 @@
+
+Bus_New.png
+size: 2324,1908
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: true
+  xy: 2026, 884
+  size: 167, 226
+  orig: 167, 226
+  offset: 0, 0
+  index: -1
+2
+  rotate: false
+  xy: 2018, 36
+  size: 167, 226
+  orig: 167, 226
+  offset: 0, 0
+  index: -1
+Back
+  rotate: true
+  xy: 704, 588
+  size: 1315, 700
+  orig: 1315, 700
+  offset: 0, 0
+  index: -1
+Body
+  rotate: true
+  xy: 2, 588
+  size: 1315, 700
+  orig: 1315, 700
+  offset: 0, 0
+  index: -1
+Effect
+  rotate: true
+  xy: 2288, 1358
+  size: 104, 28
+  orig: 104, 28
+  offset: 0, 0
+  index: -1
+Grip1
+  rotate: false
+  xy: 2111, 1603
+  size: 175, 300
+  orig: 175, 300
+  offset: 0, 0
+  index: -1
+Grip2
+  rotate: false
+  xy: 2111, 1301
+  size: 175, 300
+  orig: 175, 300
+  offset: 0, 0
+  index: -1
+S1_1
+  rotate: true
+  xy: 1406, 1016
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_2
+  rotate: false
+  xy: 1406, 706
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_3
+  rotate: true
+  xy: 1716, 1016
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_4
+  rotate: true
+  xy: 1709, 713
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_5
+  rotate: false
+  xy: 2019, 574
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_6
+  rotate: true
+  xy: 1709, 410
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_7
+  rotate: false
+  xy: 2019, 264
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_8
+  rotate: false
+  xy: 1412, 100
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S1_9
+  rotate: false
+  xy: 1715, 100
+  size: 301, 308
+  orig: 301, 308
+  offset: 0, 0
+  index: -1
+S2_1
+  rotate: false
+  xy: 2, 295
+  size: 703, 291
+  orig: 703, 291
+  offset: 0, 0
+  index: -1
+S2_2
+  rotate: false
+  xy: 2, 2
+  size: 703, 291
+  orig: 703, 291
+  offset: 0, 0
+  index: -1
+S2_3
+  rotate: false
+  xy: 707, 295
+  size: 703, 291
+  orig: 703, 291
+  offset: 0, 0
+  index: -1
+S2_4
+  rotate: false
+  xy: 707, 2
+  size: 703, 291
+  orig: 703, 291
+  offset: 0, 0
+  index: -1
+S2_5
+  rotate: false
+  xy: 1406, 1612
+  size: 703, 291
+  orig: 703, 291
+  offset: 0, 0
+  index: -1
+S2_6
+  rotate: false
+  xy: 1406, 1319
+  size: 703, 291
+  orig: 703, 291
+  offset: 0, 0
+  index: -1
+Shine
+  rotate: false
+  xy: 2288, 1464
+  size: 27, 439
+  orig: 27, 439
+  offset: 0, 0
+  index: -1
+Smoke (2)
+  rotate: true
+  xy: 1412, 536
+  size: 168, 165
+  orig: 168, 165
+  offset: 0, 0
+  index: -1
+Tyre1
+  rotate: false
+  xy: 2026, 1053
+  size: 246, 246
+  orig: 246, 246
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,132 @@
+
+Postman_Car_Front.png
+size: 2144,2128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+B_Tyre_1
+  rotate: false
+  xy: 2018, 1915
+  size: 123, 210
+  orig: 123, 210
+  offset: 0, 0
+  index: -1
+B_Tyre_2
+  rotate: false
+  xy: 2018, 1703
+  size: 123, 210
+  orig: 123, 210
+  offset: 0, 0
+  index: -1
+Back
+  rotate: false
+  xy: 2, 452
+  size: 1198, 417
+  orig: 1198, 417
+  offset: 0, 0
+  index: -1
+Body
+  rotate: false
+  xy: 2, 871
+  size: 1581, 1254
+  orig: 1581, 1254
+  offset: 0, 0
+  index: -1
+F_Tyre_1
+  rotate: false
+  xy: 2018, 1491
+  size: 123, 210
+  orig: 123, 210
+  offset: 0, 0
+  index: -1
+F_Tyre_2
+  rotate: false
+  xy: 2018, 1279
+  size: 123, 210
+  orig: 123, 210
+  offset: 0, 0
+  index: -1
+S1_1
+  rotate: true
+  xy: 1585, 1704
+  size: 421, 431
+  orig: 421, 431
+  offset: 0, 0
+  index: -1
+S1_2
+  rotate: true
+  xy: 1585, 1281
+  size: 421, 431
+  orig: 421, 431
+  offset: 0, 0
+  index: -1
+S1_3
+  rotate: true
+  xy: 1585, 858
+  size: 421, 431
+  orig: 421, 431
+  offset: 0, 0
+  index: -1
+S1_4
+  rotate: true
+  xy: 1565, 435
+  size: 421, 431
+  orig: 421, 431
+  offset: 0, 0
+  index: -1
+S1_5
+  rotate: false
+  xy: 2, 2
+  size: 421, 431
+  orig: 421, 431
+  offset: 0, 0
+  index: -1
+S1_6
+  rotate: false
+  xy: 425, 2
+  size: 421, 431
+  orig: 421, 431
+  offset: 0, 0
+  index: -1
+S1_7
+  rotate: false
+  xy: 848, 2
+  size: 421, 431
+  orig: 421, 431
+  offset: 0, 0
+  index: -1
+S1_8
+  rotate: false
+  xy: 1271, 2
+  size: 421, 431
+  orig: 421, 431
+  offset: 0, 0
+  index: -1
+S1_9
+  rotate: true
+  xy: 1694, 12
+  size: 421, 431
+  orig: 421, 431
+  offset: 0, 0
+  index: -1
+Shine
+  rotate: false
+  xy: 2018, 662
+  size: 37, 615
+  orig: 37, 615
+  offset: 0, 0
+  index: -1
+Tyre_1
+  rotate: true
+  xy: 1202, 662
+  size: 207, 361
+  orig: 207, 361
+  offset: 0, 0
+  index: -1
+Tyre_2
+  rotate: true
+  xy: 1202, 453
+  size: 207, 361
+  orig: 207, 361
+  offset: 0, 0
+  index: -1

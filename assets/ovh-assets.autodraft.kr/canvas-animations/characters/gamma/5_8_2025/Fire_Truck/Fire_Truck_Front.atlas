@@ -1,0 +1,132 @@
+
+Fire_Truck_Front.png
+size: 2888,1896
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+B_Tyre_1
+  rotate: false
+  xy: 840, 41
+  size: 123, 210
+  orig: 123, 210
+  offset: 0, 0
+  index: -1
+B_Tyre_2
+  rotate: false
+  xy: 1457, 41
+  size: 123, 210
+  orig: 123, 210
+  offset: 0, 0
+  index: -1
+Back
+  rotate: false
+  xy: 1599, 1315
+  size: 1242, 577
+  orig: 1242, 577
+  offset: 0, 0
+  index: -1
+Body
+  rotate: false
+  xy: 2, 253
+  size: 1595, 1639
+  orig: 1595, 1639
+  offset: 0, 0
+  index: -1
+F_Tyre_1
+  rotate: false
+  xy: 965, 41
+  size: 123, 210
+  orig: 123, 210
+  offset: 0, 0
+  index: -1
+F_Tyre_2
+  rotate: false
+  xy: 1090, 41
+  size: 123, 210
+  orig: 123, 210
+  offset: 0, 0
+  index: -1
+S1_1
+  rotate: true
+  xy: 1599, 892
+  size: 421, 431
+  orig: 421, 431
+  offset: 0, 0
+  index: -1
+S1_2
+  rotate: true
+  xy: 2032, 892
+  size: 421, 431
+  orig: 421, 431
+  offset: 0, 0
+  index: -1
+S1_3
+  rotate: false
+  xy: 2465, 882
+  size: 421, 431
+  orig: 421, 431
+  offset: 0, 0
+  index: -1
+S1_4
+  rotate: true
+  xy: 1599, 469
+  size: 421, 431
+  orig: 421, 431
+  offset: 0, 0
+  index: -1
+S1_5
+  rotate: true
+  xy: 2032, 469
+  size: 421, 431
+  orig: 421, 431
+  offset: 0, 0
+  index: -1
+S1_6
+  rotate: false
+  xy: 2465, 449
+  size: 421, 431
+  orig: 421, 431
+  offset: 0, 0
+  index: -1
+S1_7
+  rotate: false
+  xy: 1599, 36
+  size: 421, 431
+  orig: 421, 431
+  offset: 0, 0
+  index: -1
+S1_8
+  rotate: true
+  xy: 2022, 46
+  size: 421, 431
+  orig: 421, 431
+  offset: 0, 0
+  index: -1
+S1_9
+  rotate: true
+  xy: 2455, 26
+  size: 421, 431
+  orig: 421, 431
+  offset: 0, 0
+  index: -1
+Shine
+  rotate: true
+  xy: 840, 2
+  size: 37, 615
+  orig: 37, 615
+  offset: 0, 0
+  index: -1
+Tyre_1
+  rotate: true
+  xy: 2, 5
+  size: 246, 417
+  orig: 246, 417
+  offset: 0, 0
+  index: -1
+Tyre_2
+  rotate: true
+  xy: 421, 5
+  size: 246, 417
+  orig: 246, 417
+  offset: 0, 0
+  index: -1

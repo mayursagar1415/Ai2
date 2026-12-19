@@ -1,0 +1,125 @@
+
+Tractor_New_Front.png
+size: 2820,1900
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+B_Tyre_1
+  rotate: true
+  xy: 1843, 1596
+  size: 299, 966
+  orig: 299, 966
+  offset: 0, 0
+  index: -1
+B_Tyre_2
+  rotate: true
+  xy: 1843, 1295
+  size: 299, 966
+  orig: 299, 966
+  offset: 0, 0
+  index: -1
+Back
+  rotate: false
+  xy: 2, 425
+  size: 1007, 1470
+  orig: 1007, 1470
+  offset: 0, 0
+  index: -1
+Body
+  rotate: false
+  xy: 1011, 648
+  size: 830, 1247
+  orig: 830, 1247
+  offset: 0, 0
+  index: -1
+F_Tyre_1
+  rotate: false
+  xy: 1011, 436
+  size: 123, 210
+  orig: 123, 210
+  offset: 0, 0
+  index: -1
+F_Tyre_2
+  rotate: false
+  xy: 1136, 436
+  size: 123, 210
+  orig: 123, 210
+  offset: 0, 0
+  index: -1
+S1_1
+  rotate: true
+  xy: 2, 2
+  size: 421, 431
+  orig: 421, 431
+  offset: 0, 0
+  index: -1
+S1_2
+  rotate: true
+  xy: 435, 2
+  size: 421, 431
+  orig: 421, 431
+  offset: 0, 0
+  index: -1
+S1_3
+  rotate: true
+  xy: 868, 2
+  size: 421, 431
+  orig: 421, 431
+  offset: 0, 0
+  index: -1
+S1_4
+  rotate: false
+  xy: 1301, 41
+  size: 421, 431
+  orig: 421, 431
+  offset: 0, 0
+  index: -1
+S1_5
+  rotate: false
+  xy: 1724, 41
+  size: 421, 431
+  orig: 421, 431
+  offset: 0, 0
+  index: -1
+S1_6
+  rotate: false
+  xy: 2397, 862
+  size: 421, 431
+  orig: 421, 431
+  offset: 0, 0
+  index: -1
+S1_7
+  rotate: false
+  xy: 2397, 429
+  size: 421, 431
+  orig: 421, 431
+  offset: 0, 0
+  index: -1
+S1_8
+  rotate: true
+  xy: 2147, 6
+  size: 421, 431
+  orig: 421, 431
+  offset: 0, 0
+  index: -1
+S1_9
+  rotate: true
+  xy: 1843, 872
+  size: 421, 431
+  orig: 421, 431
+  offset: 0, 0
+  index: -1
+Tyre_1
+  rotate: true
+  xy: 1261, 474
+  size: 172, 566
+  orig: 172, 566
+  offset: 0, 0
+  index: -1
+Tyre_2
+  rotate: true
+  xy: 1829, 474
+  size: 172, 566
+  orig: 172, 566
+  offset: 0, 0
+  index: -1

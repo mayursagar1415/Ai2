@@ -1,0 +1,132 @@
+
+Ambulance_Front.png
+size: 2856,1852
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+B_Tyre_1
+  rotate: false
+  xy: 954, 17
+  size: 123, 210
+  orig: 123, 210
+  offset: 0, 0
+  index: -1
+B_Tyre_2
+  rotate: false
+  xy: 1079, 17
+  size: 123, 210
+  orig: 123, 210
+  offset: 0, 0
+  index: -1
+Back
+  rotate: false
+  xy: 1566, 1422
+  size: 1243, 426
+  orig: 1243, 426
+  offset: 0, 0
+  index: -1
+Body
+  rotate: false
+  xy: 2, 229
+  size: 1562, 1619
+  orig: 1562, 1619
+  offset: 0, 0
+  index: -1
+F_Tyre_1
+  rotate: false
+  xy: 1204, 17
+  size: 123, 210
+  orig: 123, 210
+  offset: 0, 0
+  index: -1
+F_Tyre_2
+  rotate: true
+  xy: 1946, 8
+  size: 123, 210
+  orig: 123, 210
+  offset: 0, 0
+  index: -1
+S1_1
+  rotate: false
+  xy: 1566, 989
+  size: 421, 431
+  orig: 421, 431
+  offset: 0, 0
+  index: -1
+S1_2
+  rotate: false
+  xy: 1566, 556
+  size: 421, 431
+  orig: 421, 431
+  offset: 0, 0
+  index: -1
+S1_3
+  rotate: false
+  xy: 1989, 989
+  size: 421, 431
+  orig: 421, 431
+  offset: 0, 0
+  index: -1
+S1_4
+  rotate: false
+  xy: 1989, 556
+  size: 421, 431
+  orig: 421, 431
+  offset: 0, 0
+  index: -1
+S1_5
+  rotate: false
+  xy: 2412, 989
+  size: 421, 431
+  orig: 421, 431
+  offset: 0, 0
+  index: -1
+S1_6
+  rotate: false
+  xy: 2412, 556
+  size: 421, 431
+  orig: 421, 431
+  offset: 0, 0
+  index: -1
+S1_7
+  rotate: true
+  xy: 1566, 133
+  size: 421, 431
+  orig: 421, 431
+  offset: 0, 0
+  index: -1
+S1_8
+  rotate: true
+  xy: 1999, 133
+  size: 421, 431
+  orig: 421, 431
+  offset: 0, 0
+  index: -1
+S1_9
+  rotate: false
+  xy: 2432, 123
+  size: 421, 431
+  orig: 421, 431
+  offset: 0, 0
+  index: -1
+Shine
+  rotate: true
+  xy: 1329, 94
+  size: 37, 615
+  orig: 37, 615
+  offset: 0, 0
+  index: -1
+Tyre_1
+  rotate: true
+  xy: 2, 2
+  size: 225, 474
+  orig: 225, 474
+  offset: 0, 0
+  index: -1
+Tyre_2
+  rotate: true
+  xy: 478, 2
+  size: 225, 474
+  orig: 225, 474
+  offset: 0, 0
+  index: -1
